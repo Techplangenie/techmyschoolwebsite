@@ -3,17 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Donativo Ley 60 en Puerto Rico — Tech My School</title>
+<title>Guía para donantes de la Ley 60 | Donativo a una organización sin fines de lucro — Tech My School</title>
 <link rel="icon" type="image/png" href="/assets/logo-circle.png">
-<meta name="description" content="Tech My School, organización educativa 501(c)(3) en la lista CECFL 2026 de Puerto Rico (n.º 376). Cómo donar, obtener tu recibo y apoyar a las escuelas.">
+<meta name="description" content="Guía para donantes de la Ley 60 en Puerto Rico. Tech My School es una organización sin fines de lucro 501(c)(3), n.º 376 en la lista CECFL 2026, EIN 66-0996264. Cómo donar, qué recibo recibes y qué confirmar con tu CPA.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <link rel="alternate" hreflang="en" href="https://www.techmyschool.org/act-60">
 <link rel="alternate" hreflang="es" href="https://www.techmyschool.org/es/ley-60">
 <link rel="alternate" hreflang="x-default" href="https://www.techmyschool.org/act-60">
 <link rel="canonical" href="https://www.techmyschool.org/es/ley-60">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tech My School">
-<meta property="og:title" content="Donativo Ley 60 en Puerto Rico — Tech My School">
-<meta property="og:description" content="Tech My School, organización educativa 501(c)(3) en la lista CECFL 2026 de Puerto Rico (n.º 376). Cómo donar, obtener tu recibo y apoyar a las escuelas.">
+<meta property="og:title" content="Guía para donantes de la Ley 60 | Donativo a una organización sin fines de lucro — Tech My School">
+<meta property="og:description" content="Guía para donantes de la Ley 60 en Puerto Rico. Tech My School es una organización sin fines de lucro 501(c)(3), n.º 376 en la lista CECFL 2026, EIN 66-0996264. Cómo donar, qué recibo recibes y qué confirmar con tu CPA.">
+<meta property="article:modified_time" content="2026-12-09T12:00:00-04:00">
 <meta property="og:url" content="https://www.techmyschool.org/es/ley-60">
 <meta property="og:image" content="https://www.techmyschool.org/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -23,8 +25,8 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@techmyschool">
-<meta name="twitter:title" content="Donativo Ley 60 en Puerto Rico — Tech My School">
-<meta name="twitter:description" content="Tech My School, organización educativa 501(c)(3) en la lista CECFL 2026 de Puerto Rico (n.º 376). Cómo donar, obtener tu recibo y apoyar a las escuelas.">
+<meta name="twitter:title" content="Guía para donantes de la Ley 60 | Donativo a una organización sin fines de lucro — Tech My School">
+<meta name="twitter:description" content="Guía para donantes de la Ley 60 en Puerto Rico. Tech My School es una organización sin fines de lucro 501(c)(3), n.º 376 en la lista CECFL 2026, EIN 66-0996264. Cómo donar, qué recibo recibes y qué confirmar con tu CPA.">
 <meta name="twitter:image" content="https://www.techmyschool.org/assets/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -201,19 +203,48 @@
 .doc-list{display:flex;flex-direction:column;gap:10px;margin-top:8px}
 .doc-list a,.prose a{color:var(--teal);font-weight:700}
 .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
-@media(max-width:980px){.trust{grid-template-columns:1fr 1fr}.impact{grid-template-columns:1fr 1fr}}
-@media(max-width:720px){.trust,.impact{grid-template-columns:1fr}}
+@media(max-width:980px){.trust{grid-template-columns:1fr 1fr}.impact{grid-template-columns:1fr 1fr}.paths{grid-template-columns:1fr}}
+@media(max-width:720px){.trust,.impact,.paths{grid-template-columns:1fr}.step{grid-template-columns:44px 1fr}.step .n{width:44px;height:44px}.answer{padding:20px 18px}.faq summary{align-items:flex-start}.faq summary::after{flex:none;margin-top:2px}}
+.guide{padding:34px 0 6px}
+.guide .section-head{margin-bottom:22px}
+.answer{background:#fff;border-radius:var(--radius-lg);box-shadow:var(--shadow);padding:28px 32px;border-left:6px solid var(--teal);max-width:860px}
+.answer p{font-size:17px;color:var(--ink);margin-bottom:12px;max-width:none}
+.answer p:last-child{margin-bottom:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.toc a{background:#fff;border-radius:100px;padding:8px 14px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:13.5px;color:var(--navy);box-shadow:var(--shadow)}
+.toc a:hover{color:var(--teal-dark)}
+.note{background:var(--green-soft);border-radius:var(--radius);padding:16px 20px;color:var(--ink);font-size:15.5px;margin-top:16px;max-width:78ch}
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.path{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:24px 22px;border-top:4px solid var(--teal)}
+.path.alt{border-top-color:var(--green)}
+.path h3{font-size:18px;color:var(--navy);margin-bottom:8px}
+.path p{font-size:15.5px;color:var(--ink-soft);margin:0;max-width:none}
+.steps{display:flex;flex-direction:column;gap:12px}
+.step{display:grid;grid-template-columns:52px 1fr;gap:16px;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;align-items:start}
+.step .n{width:52px;height:52px;border-radius:50%;background:var(--teal);color:#fff;font-family:'Montserrat',sans-serif;font-weight:800;display:grid;place-items:center;font-size:18px}
+.step h3{font-size:17px;color:var(--navy);margin-bottom:4px}
+.step p{font-size:15.5px;color:var(--ink-soft);margin:0;max-width:none}
+.check{list-style:none;display:flex;flex-direction:column;gap:10px;margin-top:8px}
+.check li{background:#fff;border-radius:14px;box-shadow:var(--shadow);padding:14px 16px 14px 46px;position:relative;color:var(--ink);font-size:15.5px}
+.check li::before{content:"";position:absolute;left:16px;top:18px;width:16px;height:16px;border-radius:4px;background:var(--teal)}
+.reviewed{font-size:13.5px;color:rgba(255,255,255,.78);margin-top:12px;max-width:62ch}
+.page-hero .wrap>*:nth-child(4){animation-delay:.45s}
+.page-hero .wrap>*:nth-child(5){animation-delay:.55s}
 </style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "NGO",
+  "@type": [
+    "NGO",
+    "Organization"
+  ],
+  "@id": "https://www.techmyschool.org/#organization",
   "name": "Tech My School",
   "alternateName": "Tech My School Inc.",
   "url": "https://www.techmyschool.org/",
   "logo": "https://www.techmyschool.org/assets/logo-circle.png",
   "image": "https://www.techmyschool.org/assets/og-image.jpg",
-  "description": "Tech My School es una organización sin fines de lucro 501(c)(3) con sede en Puerto Rico que crea planes tecnológicos individualizados para escuelas, capacita maestros y dona tecnología para lograr una experiencia de aprendizaje más equitativa para todos los estudiantes.",
+  "description": "Tech My School is a Puerto Rico-based 501(c)(3) nonprofit that builds individualized technology plans for schools, trains teachers, and donates technology to create a more equitable learning experience for all students.",
   "foundingDate": "2021",
   "nonprofitStatus": "Nonprofit501c3",
   "taxID": "66-0996264",
@@ -249,6 +280,30 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://www.techmyschool.org/es/ley-60",
+  "url": "https://www.techmyschool.org/es/ley-60",
+  "name": "Guía para donantes de la Ley 60: donativo a una organización sin fines de lucro",
+  "inLanguage": "es",
+  "datePublished": "2026-11-18",
+  "dateModified": "2026-12-09",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Tech My School",
+    "url": "https://www.techmyschool.org/"
+  },
+  "about": {
+    "@id": "https://www.techmyschool.org/#organization"
+  },
+  "publisher": {
+    "@id": "https://www.techmyschool.org/#organization"
+  },
+  "primaryImageOfPage": "https://www.techmyschool.org/assets/og-image.jpg"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
     {
@@ -266,8 +321,53 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Ley 60",
+      "name": "Guía para donantes de la Ley 60",
       "item": "https://www.techmyschool.org/es/ley-60"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Cómo donar a Tech My School bajo la Ley 60",
+  "inLanguage": "es",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Pregúntale a tu CPA cuál camino usa tu decreto",
+      "text": "Lee la Carta Circular 2026-001 con tu CPA o asesor contributivo. Confirma que te aplica un decreto individual, qué camino usa y que el donativo directo a una organización de la lista CECFL es la parte que quieres hacer. Nosotros no te decimos la cantidad ni te decimos que con eso cerraste el requisito.",
+      "url": "https://www.techmyschool.org/es/ley-60#como"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Confirma la entrada de la lista del año del donativo",
+      "text": "Si el donativo es del 2026, abre el PDF oficial de la CECFL y busca el n.º 376, Tech My School Inc. Guarda esa página con la fecha en que la guardaste. Si vas a donar en otro año, usa la lista que la Comisión haya publicado para ese año y pídenos la entrada vigente antes de enviar el donativo.",
+      "url": "https://www.techmyschool.org/es/ley-60#como"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Dona directo, desde la página de donar",
+      "text": "Entra a la página de donativos. Puedes donar por PayPal, Givebutter, Cash App o ATH Móvil en /techmyschool. El cheque va a nombre de Tech My School Inc., al P.O. Box 1986, Luquillo, PR 00773. En la nota escribe «Ley 60» o «Act 60» y el año, para cuadrar el recibo. Esa nota, por sí sola, no decide si el donativo cuenta.",
+      "url": "https://www.techmyschool.org/es/ley-60#como"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Guarda el recibo y pídenos la carta de donativo",
+      "text": "Las plataformas te envían su propia confirmación cuando procesan el pago. Esa confirmación no es nuestra carta. Escribe a info@techmyschool.org o llama al (858) 899-7787 y pide el acuse de donativo. Qué incluye la carta, y cuándo sale, está en la sección siguiente.",
+      "url": "https://www.techmyschool.org/es/ley-60#como"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Pásale el archivo a tu CPA para el IANE",
+      "text": "Entrégale el recibo de la plataforma o el cheque cancelado, nuestra carta, el EIN y la página de la CECFL que guardaste. Tu CPA incluye la evidencia con el informe anual. Tech My School no radica el IANE ni prepara tu planilla.",
+      "url": "https://www.techmyschool.org/es/ley-60#como"
     }
   ]
 }
@@ -277,38 +377,119 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "url": "https://www.techmyschool.org/es/ley-60",
-  "inLanguage": "es-PR",
+  "inLanguage": "es",
+  "dateModified": "2026-12-09",
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "¿Qué es Tech My School?",
+      "name": "¿Qué es el donativo de la Ley 60?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tech My School es una organización educativa 501(c)(3) con sede en Puerto Rico, fundada en 2021, que crea planes tecnológicos individualizados, capacita maestros y dona tecnología para que las escuelas puedan ofrecer una experiencia de aprendizaje más equitativa."
+        "text": "Es la aportación anual que ciertos individuos residentes inversionistas en Puerto Rico documentan con su decreto. La Ley 60-2019, que en inglés se llama Act 60, es el Código de Incentivos de Puerto Rico. La Carta Circular DDEC 2026-001 explica esa aportación para los inversionistas residentes individuales. La cantidad está en la circular. Esta página no la repite."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Cuál es su EIN?",
+      "name": "¿A quién le aplica el donativo anual?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "66-0996264."
+        "text": "La circular del 12 de enero de 2026 va dirigida a peticionarios, individuos residentes inversionistas y representantes de concesionarios bajo la Ley 22-2012 y la Ley 60-2019. Explica la Sección 6020.10(b) para un individuo residente inversionista con decreto bajo la Sección 2021.01. Si tu decreto incluye la aportación, y desde qué año, lo ves con tu CPA. Los decretos de negocio y de servicios de exportación pueden tener otros términos."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Están en la lista oficial de la CECFL?",
+      "name": "¿Tech My School es una organización sin fines de lucro donde puedo hacer el donativo de la Ley 60?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí. Tech My School Inc. es el n.º 376 de la lista oficial CECFL 2026 de organizaciones cualificadas en relación con la Sección 6020.10 de la Ley 60-2019, válida para donativos realizados del 1 de enero al 31 de diciembre de 2026."
+        "text": "Tech My School Inc. es una 501(c)(3) de Estados Unidos que opera en Puerto Rico, y es el n.º 376 de la lista oficial CECFL 2026 de organizaciones cualificadas en relación con la Sección 6020.10 de la Ley 60-2019. Esa inscripción es un hecho que tú y tu CPA pueden verificar. No es una promesa de que el donativo cumple el decreto."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Dónde están ubicados?",
+      "name": "¿Están en la lista oficial de la CECFL del 2026?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dirección postal: P.O. Box 1986, Luquillo, PR 00773. La organización sirve a escuelas en todo Puerto Rico."
+        "text": "Sí. Tech My School Inc. es el n.º 376. La lista es válida para donativos realizados del 1 de enero de 2026 al 31 de diciembre de 2026. El PDF lo publica la Comisión Especial Conjunta de Fondos Legislativos para Impacto Comunitario. Guarda la página donde sale el n.º 376 el día que dones."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuál es el EIN?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "66-0996264. El nombre legal es Tech My School Inc. La dirección postal es P.O. Box 1986, Luquillo, PR 00773."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo dar toda la aportación anual a una sola organización de la lista CECFL?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La circular dice que la ley no impide que la aportación anual completa vaya a organizaciones de la lista CECFL, incluso a una sola. El otro camino reparte la aportación entre la lista CECFL, el Fondo Especial para la Igualdad Social y otras entidades de la Sección 1101.01. Qué camino usa tu decreto, y las cantidades, están en la circular y en el decreto. Confírmalo con tu CPA. Esta página no pone una cifra en dólares."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Un donativo a Tech My School cubre el Fondo Especial para la Igualdad Social?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. El Fondo es un fondo público, no una organización sin fines de lucro. Si tu decreto exige esa parte, se paga al Fondo. Tech My School no la puede recibir por ti. Pregúntale a tu CPA qué partes, si alguna, pueden ser un donativo a una organización de la lista CECFL."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa si la lista cambia después de que yo done?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La Carta Circular 2026-001 describe el problema de listas anteriores que se publicaron tarde, cuando mucha gente ya había donado con la lista que estaba disponible. Lee esa parte con tu CPA. Guarda copia de la entrada tal como estaba cuando donaste. Para donativos del 2026 a nosotros, esa entrada es el n.º 376, Tech My School Inc. Te podemos enviar la referencia de la inscripción. No decidimos cómo el DDEC va a tratar el donativo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuándo tiene que hacerse el donativo para contar en este año?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La lista de 2026 aplica a donativos realizados del 1 de enero de 2026 al 31 de diciembre de 2026. La fecha que importa es la del recibo. Un donativo hecho en el año calendario siguiente es un donativo de ese año siguiente. Tu CPA confirma cómo reportarlo en el IANE. Esta página no añade una fecha límite distinta a las que traen la lista y la circular."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Me dan recibo y carta de donativo, y cuándo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, dos constancias. La plataforma de pago te envía su confirmación cuando procesa un donativo en línea. Un cheque se documenta con el banco. Tech My School envía después un acuse escrito, cuando cuadramos el donativo, y damos el informe formal de fin de año que se indica en la página de donativos. Escribe a info@techmyschool.org o llama al (858) 899-7787 y dinos si tienes fecha de radicación. No prometemos la carta el mismo día."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué debe decir la carta de donativo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pide el nombre legal Tech My School Inc., el EIN 66-0996264, la cantidad, la fecha, la referencia de la CECFL del año del donativo y si se entregó algún bien o servicio a cambio. Entrégale la carta a tu CPA. La carta hace constar el donativo. No dice que cumple el decreto."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo donar a una organización que yo controlo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La circular dice que la entidad no puede estar controlada por quien dona, ni por sus descendientes, ascendientes, cónyuge o socios. Tech My School es una organización independiente. Si no estás seguro de si alguna relación tuya crea un problema, pregúntale a tu CPA antes de donar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Tech My School puede confirmar el trato contributivo de un donativo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tech My School Inc. es una 501(c)(3), EIN 66-0996264. Cualquier trato contributivo de un donativo, en la planilla federal o en la de Puerto Rico, depende de los hechos de quien dona. Confirma ese trato, y si el donativo cumple tu decreto, con tu CPA o asesor contributivo. Esta guía no promete un resultado contributivo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Ustedes dan asesoría contributiva?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Podemos darte la referencia de la lista CECFL, el EIN y los recibos. Revisa la carta circular oficial del DDEC y la lista oficial de la CECFL, y confirma con tu CPA o asesor legal los requisitos que aplican a tu decreto."
       }
     },
     {
@@ -316,23 +497,23 @@
       "name": "¿Cómo dono?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Puedes donar en línea por PayPal o Givebutter, o enviar un cheque por correo a P.O. Box 1986, Luquillo, PR 00773. Para otros arreglos, escribe a info@techmyschool.org o llama al (858) 899-7787."
+        "text": "Desde la página de donativos: PayPal, Givebutter, Cash App o ATH Móvil en /techmyschool. O envía un cheque a nombre de Tech My School Inc. al P.O. Box 1986, Luquillo, PR 00773. Para otro arreglo, escribe a info@techmyschool.org o llama al (858) 899-7787. Dona directo a Tech My School."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Recibiré un recibo?",
+      "name": "¿La Ley 60 y el Act 60 son lo mismo?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí. Conserva tus recibos para tus registros. Tech My School también ofrece un informe formal de fin de año, como se indica en nuestra página de donativos."
+        "text": "Sí. La Ley 60-2019 y el Act 60-2019 son el nombre en español y en inglés del Código de Incentivos de Puerto Rico, del 1 de julio de 2019. Esta guía y la guía en inglés en /act-60 describen la misma organización y la misma inscripción de 2026."
       }
     },
     {
       "@type": "Question",
-      "name": "¿A quién debo consultar sobre si un donativo cumple mi decreto de la Ley 60?",
+      "name": "¿Esta guía cubre los decretos de negocio?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Revisa la carta circular oficial del DDEC y la lista oficial de la CECFL, y confirma con tu CPA o asesor legal los requisitos que aplican a tu decreto. Podemos darte la información de nuestra inscripción, el EIN y los recibos; no podemos asesorar sobre tu situación contributiva personal."
+        "text": "No. La Carta Circular 2026-001, que es la que sigue esta guía, habla de la aportación de los individuos residentes inversionistas. Si tienes un decreto de negocio o de servicios de exportación, pregúntale a tu CPA qué exige ese decreto antes de donar."
       }
     }
   ]
@@ -375,6 +556,7 @@
           <a href="https://connect.techmyschool.org" target="_blank" rel="noopener"><strong>Acceso para maestros y cursos</strong><span>Tu plataforma de aprendizaje en LearnWorlds</span></a>
           <a href="../resources.html#grants"><strong>Subvenciones</strong><span>Audífonos para el salón — PR y EE. UU.</span></a>
           <a href="../resources.html#esports"><strong>Liga de esports</strong><span>8 escuelas, todos los viernes a las 3:00 p. m.</span></a>
+          <a href="/es/ley-60"><strong>Guía para donantes de la Ley 60</strong><span>Lista CECFL, n.º 376 · cómo donar</span></a>
         </div>
       </li>
       <li><a href="contact.html">Contacto</a></li>
@@ -389,139 +571,290 @@
   <div class="bg"></div>
   <div class="scrim"></div>
   <div class="wrap">
-    <div class="eyebrow" style="color:#8ce8ac">Ley 60 · Lista CECFL n.º 376</div>
-    <h1>Donativos de Ley 60 a Tech My School</h1>
-    <p>Tech My School es una organización educativa 501(c)(3) de Puerto Rico que equipa a las escuelas con planes tecnológicos, capacitación para maestros y herramientas donadas.</p>
+    <div class="eyebrow" style="color:#8ce8ac">Donantes Ley 60 · Lista CECFL 2026, n.º 376</div>
+    <h1>Guía para donantes de la Ley 60</h1>
+    <p>Si tienes un decreto y estás buscando una organización sin fines de lucro en Puerto Rico para el donativo anual, aquí está cómo funciona donarle a Tech My School y qué papeles guardar.</p>
+    <p class="reviewed">Revisada el 9 de diciembre de 2026. Fuentes: Carta Circular DDEC 2026-001 (12 de enero de 2026) y la lista oficial de la CECFL para el 2026. Esta página no pone una cantidad en dólares ni promete un resultado contributivo.</p>
     <div class="cta-row">
       <a class="btn btn-teal" href="donate.html">Donar</a>
-      <a class="btn btn-white" href="contact.html">Contacto</a>
+      <a class="btn btn-white" href="#como">Cómo se dona</a>
     </div>
   </div>
 </div>
 
-<section id="quienes">
+<section class="guide" id="inicio">
   <div class="wrap prose">
-    <div class="section-head">
-      <div class="eyebrow">Ley 60</div>
-      <h2>Quiénes somos</h2>
+    <div class="answer">
+      <p>El donativo de la Ley 60 es la aportación anual que ciertos individuos residentes inversionistas en Puerto Rico documentan con su decreto. La Ley 60-2019 y el Act 60 son la misma ley: el Código de Incentivos de Puerto Rico. La <a href="https://docs.pr.gov/files/DDEC/Aviso%20Público/Carta%20Circular%20DDEC%20NÚM.%202026-001%20(OIN)%20Donaciones%20IRI%20-%201.12.26.pdf" target="_blank" rel="noopener">Carta Circular DDEC 2026-001</a> es la explicación oficial de a quién le aplica y cómo se puede dirigir la aportación. Las cantidades están en la circular. En esta guía no las repetimos.</p>
+      <p>Tech My School Inc. es una organización sin fines de lucro 501(c)(3) y aparece como el n.º 376 en la lista oficial de la CECFL para donativos hechos del 1 de enero al 31 de diciembre de 2026. EIN 66-0996264. Si ese donativo cumple tu decreto lo confirma tu CPA o tu asesor contributivo. Nosotros te damos la inscripción, el EIN y el recibo. No asesoramos sobre decretos.</p>
     </div>
-    <p>Tech My School Inc., conocida como Tech My School, es una organización educativa 501(c)(3) de los Estados Unidos con sede en Puerto Rico. Robert Cobbs (fundador y presidente, CEO y miembro de la junta) e Irina Cobbs (COO y cofundadora) fundaron la organización en 2021. El IRS emitió la exención contributiva federal en marzo de 2022 (<a href="https://projects.propublica.org/nonprofits/organizations/660996264" target="_blank" rel="noopener">ProPublica Nonprofit Explorer</a>).</p>
-    <p>Dirección postal: P.O. Box 1986, Luquillo, PR 00773. Teléfono: <a href="tel:+18588997787">(858) 899-7787</a>. Correo: <a href="mailto:info@techmyschool.org">info@techmyschool.org</a>. Sitio web: <a href="https://www.techmyschool.org/">techmyschool.org</a>.</p>
-    <p>Los programas incluyen planes tecnológicos individualizados, desarrollo profesional para maestros, donaciones de tecnología, el Mobile STEM Lab y la Conferencia de Educadores EdTech de Primavera.</p>
+    <nav class="toc" aria-label="En esta página" style="margin-top:22px">
+      <a href="#a-quien">A quién le aplica</a>
+      <a href="#circular">Qué dice la circular</a>
+      <a href="#elegibilidad">Prueba de elegibilidad</a>
+      <a href="#como">Cómo donar</a>
+      <a href="#recibo">Recibo y carta</a>
+      <a href="#impacto">Qué apoya el donativo</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <p style="margin-top:18px"><a href="/act-60">Read this guide in English</a>.</p>
   </div>
 </section>
 
-<section id="cecfl" style="padding-top:0">
+<section class="guide" id="a-quien">
   <div class="wrap prose">
     <div class="section-head">
-      <div class="eyebrow">Inscripción oficial</div>
-      <h2>Nuestra inscripción CECFL</h2>
+      <div class="eyebrow">El requisito</div>
+      <h2>A quién le aplica el donativo anual de la Ley 60</h2>
     </div>
-    <p>Tech My School es una organización 501(c)(3) de los Estados Unidos y figura como el n.º 376 en la lista oficial CECFL 2026. La lista nombra a Tech My School Inc. y cubre los donativos realizados del 1 de enero de 2026 al 31 de diciembre de 2026.</p>
-    <div class="trust">
-      <div class="card"><div class="k">EIN</div><div class="v">66-0996264</div></div>
-      <div class="card"><div class="k">CECFL 2026</div><div class="v">N.º 376 de la lista</div></div>
-      <div class="card"><div class="k">Dirección postal</div><div class="v">P.O. Box 1986, Luquillo, PR 00773</div></div>
-      <div class="card"><div class="k">Fundada</div><div class="v">2021</div></div>
+    <p>La Carta Circular 2026-001, del 12 de enero de 2026, la emitió la Oficina de Incentivos para Negocios del Departamento de Desarrollo Económico y Comercio (DDEC). Va dirigida a peticionarios, individuos residentes inversionistas y representantes de concesionarios de exención contributiva bajo la Ley 22-2012 y la Ley 60-2019.</p>
+    <p>La circular explica la Sección 6020.10(b) del Código de Incentivos. Según la describe, todo individuo residente inversionista con decreto otorgado bajo la Sección 2021.01 tiene que incluir, con su Informe Anual de Negocio Exento (IANE), evidencia de la aportación anual a entidades sin fines de lucro que operan en Puerto Rico bajo la Sección 1101.01 del Código de Rentas Internas.</p>
+    <p>Ese mismo texto dice que la entidad no puede estar controlada por quien dona, ni por sus descendientes, ascendientes, cónyuge o socios. Tech My School es una 501(c)(3) independiente. Si en tu caso hay una relación familiar o de negocio que pueda leerse como control, pregúntale a tu CPA antes de donar.</p>
+    <p>Esta guía sigue esa circular. Está escrita para personas con decreto individual que buscan dónde hacer el donativo a una organización sin fines de lucro. Un decreto de negocio o de servicios de exportación puede pedir otra cosa. Si el tuyo no es de inversionista residente individual, no te guíes por esta página: confirma con tu CPA.</p>
+    <div class="note"><strong>Confírmalo con tu decreto en la mano.</strong> Si el decreto exige la aportación, desde qué año y por cuál camino, depende del texto del decreto y de la fecha en que se otorgó. Tech My School no te puede decir que el donativo cumple el requisito.</div>
+  </div>
+</section>
+
+<section class="guide" id="circular">
+  <div class="wrap prose">
+    <div class="section-head">
+      <div class="eyebrow">Fuente oficial</div>
+      <h2>Qué dice la Carta Circular 2026-001 sobre a dónde puede ir el donativo</h2>
     </div>
-    <div class="doc-list" style="margin-top:28px">
-      <a href="https://cecflpr.org/assets/files/Listado_OSFL-Erradicacion_Infantil%28Ley60%29.pdf" target="_blank" rel="noopener">Lista oficial CECFL 2026 (PDF), n.º 376</a>
+    <p>Las cantidades y el detalle de la radicación están en la circular. Allí se describen dos caminos. Ninguno de los dos se copia aquí con una cifra.</p>
+    <div class="paths">
+      <article class="path">
+        <h3>La aportación completa, a la lista de la CECFL</h3>
+        <p>La Sección 6020.10, como la explica la circular, no impide que la aportación anual completa vaya a organizaciones de la lista que publica la Comisión Especial Conjunta de Fondos Legislativos para Impacto Comunitario (CECFL). Son entidades que, entre sus servicios, atienden la erradicación de la pobreza infantil y operan en Puerto Rico bajo la Sección 1101.01. Puede ir completa a las de esa lista, incluso a una sola. Tu CPA confirma si tu decreto permite ese camino.</p>
+      </article>
+      <article class="path alt">
+        <h3>El reparto que describe la Ley 32-2024</h3>
+        <p>La Ley 32 del 18 de enero de 2024 enmendó la Sección 6020.10(b). La circular explica un camino que dirige una parte a organizaciones de la lista CECFL, una parte al Fondo Especial para la Igualdad Social y una parte a otras entidades cubiertas por la Sección 1101.01. El Fondo es un fondo público. No es un donativo a una organización sin fines de lucro. Si tu decreto exige esa parte, se paga al Fondo. Tech My School no la puede recibir por ti ni depositarla a tu nombre.</p>
+      </article>
+    </div>
+    <p style="margin-top:18px">La circular también cuenta por qué las listas anteriores al 2025 confundieron a tanta gente: no siempre salían en una fecha pareja, y había quien ya había donado con la lista que estaba pública en ese momento. Lee esa parte. El día que dones, guarda la página del PDF donde sale la organización que escogiste. Para un donativo del 2026 a nosotros, esa página es el n.º 376, Tech My School Inc.</p>
+    <p>La evidencia de la aportación se incluye con el IANE. Tu CPA sabe a qué año pertenece y cuándo se radica. El donativo cuenta en el año en que se hace. La lista CECFL de 2026 vale para donativos realizados del 1 de enero de 2026 al 31 de diciembre de 2026. La fecha que vale es la del recibo.</p>
+    <div class="doc-list">
+      <a href="https://docs.pr.gov/files/DDEC/Aviso%20Público/Carta%20Circular%20DDEC%20NÚM.%202026-001%20(OIN)%20Donaciones%20IRI%20-%201.12.26.pdf" target="_blank" rel="noopener">Carta Circular DDEC 2026-001 (PDF) — donaciones requeridas a individuos residentes inversionistas</a>
+      <a href="https://cecflpr.org/assets/files/Listado_OSFL-Erradicacion_Infantil%28Ley60%29.pdf" target="_blank" rel="noopener">Lista oficial CECFL 2026 (PDF) — Tech My School Inc., n.º 376</a>
       <a href="https://cecflpr.org/" target="_blank" rel="noopener">Sitio de la CECFL</a>
-      <a href="https://docs.pr.gov/files/DDEC/Aviso%20Público/Carta%20Circular%20DDEC%20NÚM.%202026-001%20(OIN)%20Donaciones%20IRI%20-%201.12.26.pdf" target="_blank" rel="noopener">Carta Circular DDEC 2026-001 (PDF)</a>
+    </div>
+  </div>
+</section>
+
+<section class="guide" id="elegibilidad">
+  <div class="wrap prose">
+    <div class="section-head">
+      <div class="eyebrow">Elegibilidad</div>
+      <h2>Prueba de que Tech My School está en la lista</h2>
+    </div>
+    <p>Esto lo puedes verificar tú mismo. No es una determinación de que el donativo cumple tu decreto.</p>
+    <div class="trust">
+      <div class="card"><div class="k">Nombre legal</div><div class="v">Tech My School Inc.</div></div>
+      <div class="card"><div class="k">EIN</div><div class="v">66-0996264</div></div>
+      <div class="card"><div class="k">CECFL 2026</div><div class="v">N.º 376</div></div>
+      <div class="card"><div class="k">Vigencia</div><div class="v">1 ene–31 dic 2026</div></div>
+    </div>
+    <p style="margin-top:18px">La lista oficial se titula como el listado de organizaciones que, entre sus servicios, trabajan para erradicar la pobreza infantil, publicado por la Comisión Especial Conjunta de Fondos Legislativos para Impacto Comunitario según la Sección 6020.10 de la Ley 60-2019. La edición de 2026 dice que es válida para donativos realizados del 1 de enero de 2026 al 31 de diciembre de 2026. El n.º 376 es Tech My School Inc. La lista describe a la organización como una entidad sin fines de lucro enfocada en mejorar las escuelas a través de la tecnología.</p>
+    <p>Tech My School es una 501(c)(3) de Estados Unidos. El IRS emitió la exención federal en marzo de 2022. La organización se fundó en Puerto Rico en 2021. Dirección postal: P.O. Box 1986, Luquillo, PR 00773.</p>
+    <ul class="check">
+      <li>El nombre legal en el recibo es Tech My School Inc.</li>
+      <li>El EIN es 66-0996264.</li>
+      <li>La fecha del donativo cae dentro del año de la lista que estás usando. Para el 2026, del 1 de enero al 31 de diciembre, y la entrada es el n.º 376.</li>
+      <li>Donaste directo a Tech My School, no a través de otra persona.</li>
+      <li>Guardaste la página del PDF de la CECFL y le pasaste el recibo a tu CPA junto con la circular.</li>
+    </ul>
+    <div class="doc-list" style="margin-top:22px">
+      <a href="https://cecflpr.org/assets/files/Listado_OSFL-Erradicacion_Infantil%28Ley60%29.pdf" target="_blank" rel="noopener">Lista oficial CECFL 2026 (PDF), n.º 376</a>
       <a href="https://hacienda.pr.gov/comerciantes/sin-fines-de-lucro/lista-de-sin-fines-de-lucro" target="_blank" rel="noopener">Lista de entidades sin fines de lucro de Hacienda</a>
       <a href="https://www.guidestar.org/profile/66-0996264" target="_blank" rel="noopener">Perfil en GuideStar</a>
       <a href="https://www.charitynavigator.org/ein/660996264" target="_blank" rel="noopener">Perfil en Charity Navigator</a>
       <a href="https://projects.propublica.org/nonprofits/organizations/660996264" target="_blank" rel="noopener">Planillas del IRS en ProPublica</a>
     </div>
-    <p style="margin-top:22px">El Departamento de Desarrollo Económico y Comercio (DDEC) de Puerto Rico publicó la Carta Circular 2026-001 sobre el requisito anual de donativo para ciertos titulares de decretos de la Ley 60. Lee la circular oficial y confirma con tu CPA o asesor legal el camino que aplica a tu decreto.</p>
   </div>
 </section>
 
-<section id="como" style="padding-top:0">
+<section class="guide" id="como">
   <div class="wrap prose">
     <div class="section-head">
-      <div class="eyebrow">Donar</div>
-      <h2>Cómo donar</h2>
+      <div class="eyebrow">Paso a paso</div>
+      <h2>Cómo donar a Tech My School</h2>
     </div>
-    <p>Puedes donar en línea por <a href="https://www.paypal.com/donate/?hosted_button_id=9U9P783U5GLAE" target="_blank" rel="noopener">PayPal</a> o <a href="https://givebutter.com/donatetechmyschool" target="_blank" rel="noopener">Givebutter</a>, o enviar un cheque por correo a P.O. Box 1986, Luquillo, PR 00773. Para otros arreglos, escribe a <a href="mailto:info@techmyschool.org">info@techmyschool.org</a> o llama al <a href="tel:+18588997787">(858) 899-7787</a>.</p>
-    <p>Conserva tus recibos para tus registros. Tech My School también ofrece un informe formal de fin de año, como se indica en nuestra <a href="donate.html">página de donativos</a>.</p>
+    <div class="steps">
+      <article class="step">
+        <div class="n">1</div>
+        <div>
+          <h3>Pregúntale a tu CPA cuál camino usa tu decreto</h3>
+          <p>Lee la Carta Circular 2026-001 con tu CPA o asesor contributivo. Confirma que te aplica un decreto individual, qué camino usa y que el donativo directo a una organización de la lista CECFL es la parte que quieres hacer. Nosotros no te decimos la cantidad ni te decimos que con eso cerraste el requisito.</p>
+        </div>
+      </article>
+      <article class="step">
+        <div class="n">2</div>
+        <div>
+          <h3>Confirma la entrada de la lista del año del donativo</h3>
+          <p>Si el donativo es del 2026, abre el PDF oficial de la CECFL y busca el n.º 376, Tech My School Inc. Guarda esa página con la fecha en que la guardaste. Si vas a donar en otro año, usa la lista que la Comisión haya publicado para ese año y pídenos la entrada vigente antes de enviar el donativo.</p>
+        </div>
+      </article>
+      <article class="step">
+        <div class="n">3</div>
+        <div>
+          <h3>Dona directo, desde la página de donar</h3>
+          <p>Entra a la <a href="donate.html">página de donativos</a>. Puedes donar por <a href="https://www.paypal.com/donate/?hosted_button_id=9U9P783U5GLAE" target="_blank" rel="noopener">PayPal</a>, <a href="https://givebutter.com/donatetechmyschool" target="_blank" rel="noopener">Givebutter</a>, <a href="https://cash.app/$techmyschool" target="_blank" rel="noopener">Cash App</a> o ATH Móvil en /techmyschool. El cheque va a nombre de Tech My School Inc., al P.O. Box 1986, Luquillo, PR 00773. En la nota escribe «Ley 60» o «Act 60» y el año, para cuadrar el recibo. Esa nota, por sí sola, no decide si el donativo cuenta.</p>
+        </div>
+      </article>
+      <article class="step">
+        <div class="n">4</div>
+        <div>
+          <h3>Guarda el recibo y pídenos la carta de donativo</h3>
+          <p>Las plataformas te envían su propia confirmación cuando procesan el pago. Esa confirmación no es nuestra carta. Escribe a <a href="mailto:info@techmyschool.org">info@techmyschool.org</a> o llama al <a href="tel:+18588997787">(858) 899-7787</a> y pide el acuse de donativo. Qué incluye la carta, y cuándo sale, está en la sección siguiente.</p>
+        </div>
+      </article>
+      <article class="step">
+        <div class="n">5</div>
+        <div>
+          <h3>Pásale el archivo a tu CPA para el IANE</h3>
+          <p>Entrégale el recibo de la plataforma o el cheque cancelado, nuestra carta, el EIN y la página de la CECFL que guardaste. Tu CPA incluye la evidencia con el informe anual. Tech My School no radica el IANE ni prepara tu planilla.</p>
+        </div>
+      </article>
+    </div>
     <div class="cta-row">
-      <a class="btn btn-teal" href="https://www.paypal.com/donate/?hosted_button_id=9U9P783U5GLAE" target="_blank" rel="noopener">Donar con PayPal <span class="arrow">→</span></a>
-      <a class="btn btn-green" href="https://givebutter.com/donatetechmyschool" target="_blank" rel="noopener">Donar con Givebutter <span class="arrow">→</span></a>
+      <a class="btn btn-teal" href="donate.html">Ir a donar <span class="arrow">→</span></a>
+      <a class="btn btn-green" href="mailto:info@techmyschool.org?subject=Carta%20de%20donativo%20Ley%2060">Pedir la carta de donativo <span class="arrow">→</span></a>
     </div>
   </div>
 </section>
 
-<section id="apoya" style="padding-top:0">
+<section class="guide" id="recibo">
+  <div class="wrap prose">
+    <div class="section-head">
+      <div class="eyebrow">Papeles</div>
+      <h2>Qué recibo y qué carta recibes, y cuándo</h2>
+    </div>
+    <p>Al final debes tener dos constancias distintas. Las emiten personas distintas, en momentos distintos.</p>
+    <div class="paths">
+      <article class="path">
+        <h3>El recibo del pago</h3>
+        <p>Si donas en línea, PayPal, Givebutter, Cash App o ATH Móvil te manda su confirmación en cuanto esa plataforma procesa el pago. Un cheque se documenta con el cheque cancelado o el movimiento del banco, y con nuestra carta cuando cuadramos el depósito. Guárdalos todos. La fecha del recibo es la que tu CPA va a usar.</p>
+      </article>
+      <article class="path alt">
+        <h3>La carta de Tech My School</h3>
+        <p>Cuando podemos cuadrar el donativo, enviamos un acuse escrito para tus archivos, y damos el informe formal de fin de año que se describe en la página de donativos. Pide la carta a info@techmyschool.org o al (858) 899-7787. Dinos si tienes una fecha de radicación. No publicamos una cantidad fija de horas.</p>
+      </article>
+    </div>
+    <p style="margin-top:18px">Pide que la carta muestre el nombre legal Tech My School Inc., el EIN 66-0996264, la cantidad, la fecha del donativo, la referencia de la CECFL cuando el donativo se hizo en un año en que aparecemos en la lista de ese año (n.º 376 para el 2026) y si se entregó algún bien o servicio a cambio. Esa carta se la pasas a tu CPA. Hace constar el donativo. No dice que cumple el decreto y no es asesoría contributiva.</p>
+    <div class="note"><strong>No prometemos la carta el mismo día.</strong> El recibo de la plataforma llega cuando la envía el procesador del pago. Nuestra carta sale cuando el donativo está cuadrado. Si vas a donar cerca del 31 de diciembre, escríbenos el mismo día para que la carta esté en el archivo de tu CPA.</div>
+  </div>
+</section>
+
+<section class="guide" id="impacto">
   <div class="wrap prose">
     <div class="section-head">
       <div class="eyebrow">Impacto</div>
-      <h2>Qué apoya tu donativo</h2>
+      <h2>Qué apoya un donativo a Tech My School</h2>
     </div>
-    <p>Las cifras de abajo son las que aparecen hoy en techmyschool.org.</p>
-    <div class="impact">
-      <div class="card"><div class="num">50+</div><div class="lbl">Escuelas servidas</div></div>
-      <div class="card"><div class="num">5,000+</div><div class="lbl">Estudiantes impactados</div></div>
+    <p>Tech My School prepara planes de tecnología para las escuelas, capacita maestros y lleva tecnología al salón, incluso con el <a href="stem-lab.html">Mobile STEM Lab</a>. Los donativos también apoyan la <a href="conference.html">Conferencia de Educadores de Primavera</a>. El trabajo está en las escuelas de Puerto Rico todo el año, no solo en temporada de donativos.</p>
+    <div class="impact" style="grid-template-columns:1fr 1fr;max-width:720px">
+      <div class="card"><div class="num">5,000+</div><div class="lbl">Estudiantes alcanzados</div></div>
       <div class="card"><div class="num">500+</div><div class="lbl">Maestros capacitados</div></div>
-      <div class="card"><div class="num">100+</div><div class="lbl">Sesiones de desarrollo profesional al año</div></div>
-      <div class="card"><div class="num">21</div><div class="lbl">Municipios de Puerto Rico</div></div>
-      <div class="card"><div class="num">$1 millón+</div><div class="lbl">En bienes y servicios donados</div></div>
     </div>
-    <p style="margin-top:22px">Los donativos apoyan planes tecnológicos individualizados, desarrollo profesional para maestros, donaciones de tecnología y el Mobile STEM Lab. También apoyan la 4.ª Conferencia anual de Educadores EdTech de Primavera, el 12 y 13 de abril de 2027, en el Wyndham Grand Rio Mar, Río Grande, Puerto Rico, con más de 50 conferenciantes. <a href="conference.html">Detalles de la conferencia</a>.</p>
+    <p style="margin-top:18px">Esas son las únicas cifras de impacto que usa esta guía. Los programas están en la página de <a href="../services.html">servicios</a>. El día a día se ve en el sitio y en nuestras redes. Aquí no nombramos estudiantes.</p>
   </div>
 </section>
 
-<section id="faq" style="padding-top:0">
+<section class="guide" id="preguntas">
   <div class="wrap">
     <div class="section-head">
-      <div class="eyebrow">Donantes</div>
-      <h2>Preguntas frecuentes</h2>
+      <div class="eyebrow">Lo que preguntan las personas con decreto</div>
+      <h2>Preguntas frecuentes sobre el donativo de la Ley 60</h2>
+      <p>Respuestas cortas para quien busca una organización sin fines de lucro donde hacer el donativo. Lo que aplica a tu decreto lo confirma tu CPA.</p>
     </div>
     <div class="faq">
       <details>
-        <summary>¿Qué es Tech My School?</summary>
-        <div class="a">Tech My School es una organización educativa 501(c)(3) con sede en Puerto Rico, fundada en 2021, que crea planes tecnológicos individualizados, capacita maestros y dona tecnología para que las escuelas puedan ofrecer una experiencia de aprendizaje más equitativa.</div>
+        <summary>¿Qué es el donativo de la Ley 60?</summary>
+        <div class="a">Es la aportación anual que ciertos individuos residentes inversionistas en Puerto Rico documentan con su decreto. La Ley 60-2019, que en inglés se llama Act 60, es el Código de Incentivos de Puerto Rico. La Carta Circular DDEC 2026-001 explica esa aportación para los inversionistas residentes individuales. La cantidad está en la circular. Esta página no la repite.</div>
       </details>
       <details>
-        <summary>¿Cuál es su EIN?</summary>
-        <div class="a">66-0996264.</div>
+        <summary>¿A quién le aplica el donativo anual?</summary>
+        <div class="a">La circular del 12 de enero de 2026 va dirigida a peticionarios, individuos residentes inversionistas y representantes de concesionarios bajo la Ley 22-2012 y la Ley 60-2019. Explica la Sección 6020.10(b) para un individuo residente inversionista con decreto bajo la Sección 2021.01. Si tu decreto incluye la aportación, y desde qué año, lo ves con tu CPA. Los decretos de negocio y de servicios de exportación pueden tener otros términos.</div>
       </details>
       <details>
-        <summary>¿Están en la lista oficial de la CECFL?</summary>
-        <div class="a">Sí. Tech My School Inc. es el n.º 376 de la <a href="https://cecflpr.org/assets/files/Listado_OSFL-Erradicacion_Infantil%28Ley60%29.pdf" style="color:var(--teal);font-weight:700" target="_blank" rel="noopener">lista oficial CECFL 2026</a> de organizaciones cualificadas en relación con la Sección 6020.10 de la Ley 60-2019, válida para donativos realizados del 1 de enero al 31 de diciembre de 2026.</div>
+        <summary>¿Tech My School es una organización sin fines de lucro donde puedo hacer el donativo de la Ley 60?</summary>
+        <div class="a">Tech My School Inc. es una 501(c)(3) de Estados Unidos que opera en Puerto Rico, y es el n.º 376 de la lista oficial CECFL 2026 de organizaciones cualificadas en relación con la Sección 6020.10 de la Ley 60-2019. Esa inscripción es un hecho que tú y tu CPA pueden verificar. No es una promesa de que el donativo cumple el decreto.</div>
       </details>
       <details>
-        <summary>¿Dónde están ubicados?</summary>
-        <div class="a">Dirección postal: P.O. Box 1986, Luquillo, PR 00773. La organización sirve a escuelas en todo Puerto Rico.</div>
+        <summary>¿Están en la lista oficial de la CECFL del 2026?</summary>
+        <div class="a">Sí. Tech My School Inc. es el n.º 376. La lista es válida para donativos realizados del 1 de enero de 2026 al 31 de diciembre de 2026. El PDF lo publica la Comisión Especial Conjunta de Fondos Legislativos para Impacto Comunitario. Guarda la página donde sale el n.º 376 el día que dones.</div>
+      </details>
+      <details>
+        <summary>¿Cuál es el EIN?</summary>
+        <div class="a">66-0996264. El nombre legal es Tech My School Inc. La dirección postal es P.O. Box 1986, Luquillo, PR 00773.</div>
+      </details>
+      <details>
+        <summary>¿Puedo dar toda la aportación anual a una sola organización de la lista CECFL?</summary>
+        <div class="a">La circular dice que la ley no impide que la aportación anual completa vaya a organizaciones de la lista CECFL, incluso a una sola. El otro camino reparte la aportación entre la lista CECFL, el Fondo Especial para la Igualdad Social y otras entidades de la Sección 1101.01. Qué camino usa tu decreto, y las cantidades, están en la circular y en el decreto. Confírmalo con tu CPA. Esta página no pone una cifra en dólares.</div>
+      </details>
+      <details>
+        <summary>¿Un donativo a Tech My School cubre el Fondo Especial para la Igualdad Social?</summary>
+        <div class="a">No. El Fondo es un fondo público, no una organización sin fines de lucro. Si tu decreto exige esa parte, se paga al Fondo. Tech My School no la puede recibir por ti. Pregúntale a tu CPA qué partes, si alguna, pueden ser un donativo a una organización de la lista CECFL.</div>
+      </details>
+      <details>
+        <summary>¿Qué pasa si la lista cambia después de que yo done?</summary>
+        <div class="a">La Carta Circular 2026-001 describe el problema de listas anteriores que se publicaron tarde, cuando mucha gente ya había donado con la lista que estaba disponible. Lee esa parte con tu CPA. Guarda copia de la entrada tal como estaba cuando donaste. Para donativos del 2026 a nosotros, esa entrada es el n.º 376, Tech My School Inc. Te podemos enviar la referencia de la inscripción. No decidimos cómo el DDEC va a tratar el donativo.</div>
+      </details>
+      <details>
+        <summary>¿Cuándo tiene que hacerse el donativo para contar en este año?</summary>
+        <div class="a">La lista de 2026 aplica a donativos realizados del 1 de enero de 2026 al 31 de diciembre de 2026. La fecha que importa es la del recibo. Un donativo hecho en el año calendario siguiente es un donativo de ese año siguiente. Tu CPA confirma cómo reportarlo en el IANE. Esta página no añade una fecha límite distinta a las que traen la lista y la circular.</div>
+      </details>
+      <details>
+        <summary>¿Me dan recibo y carta de donativo, y cuándo?</summary>
+        <div class="a">Sí, dos constancias. La plataforma de pago te envía su confirmación cuando procesa un donativo en línea. Un cheque se documenta con el banco. Tech My School envía después un acuse escrito, cuando cuadramos el donativo, y damos el informe formal de fin de año que se indica en la página de donativos. Escribe a info@techmyschool.org o llama al (858) 899-7787 y dinos si tienes fecha de radicación. No prometemos la carta el mismo día.</div>
+      </details>
+      <details>
+        <summary>¿Qué debe decir la carta de donativo?</summary>
+        <div class="a">Pide el nombre legal Tech My School Inc., el EIN 66-0996264, la cantidad, la fecha, la referencia de la CECFL del año del donativo y si se entregó algún bien o servicio a cambio. Entrégale la carta a tu CPA. La carta hace constar el donativo. No dice que cumple el decreto.</div>
+      </details>
+      <details>
+        <summary>¿Puedo donar a una organización que yo controlo?</summary>
+        <div class="a">La circular dice que la entidad no puede estar controlada por quien dona, ni por sus descendientes, ascendientes, cónyuge o socios. Tech My School es una organización independiente. Si no estás seguro de si alguna relación tuya crea un problema, pregúntale a tu CPA antes de donar.</div>
+      </details>
+      <details>
+        <summary>¿Tech My School puede confirmar el trato contributivo de un donativo?</summary>
+        <div class="a">Tech My School Inc. es una 501(c)(3), EIN 66-0996264. Cualquier trato contributivo de un donativo, en la planilla federal o en la de Puerto Rico, depende de los hechos de quien dona. Confirma ese trato, y si el donativo cumple tu decreto, con tu CPA o asesor contributivo. Esta guía no promete un resultado contributivo.</div>
+      </details>
+      <details>
+        <summary>¿Ustedes dan asesoría contributiva?</summary>
+        <div class="a">No. Podemos darte la referencia de la lista CECFL, el EIN y los recibos. Revisa la carta circular oficial del DDEC y la lista oficial de la CECFL, y confirma con tu CPA o asesor legal los requisitos que aplican a tu decreto.</div>
       </details>
       <details>
         <summary>¿Cómo dono?</summary>
-        <div class="a">Puedes donar en línea por <a href="https://www.paypal.com/donate/?hosted_button_id=9U9P783U5GLAE" style="color:var(--teal);font-weight:700" target="_blank" rel="noopener">PayPal</a> o <a href="https://givebutter.com/donatetechmyschool" style="color:var(--teal);font-weight:700" target="_blank" rel="noopener">Givebutter</a>, o enviar un cheque por correo a P.O. Box 1986, Luquillo, PR 00773. Para otros arreglos, escribe a <a href="mailto:info@techmyschool.org" style="color:var(--teal);font-weight:700">info@techmyschool.org</a> o llama al (858) 899-7787.</div>
+        <div class="a">Desde la página de donativos: PayPal, Givebutter, Cash App o ATH Móvil en /techmyschool. O envía un cheque a nombre de Tech My School Inc. al P.O. Box 1986, Luquillo, PR 00773. Para otro arreglo, escribe a info@techmyschool.org o llama al (858) 899-7787. Dona directo a Tech My School.</div>
       </details>
       <details>
-        <summary>¿Recibiré un recibo?</summary>
-        <div class="a">Sí. Conserva tus recibos para tus registros. Tech My School también ofrece un informe formal de fin de año, como se indica en nuestra <a href="donate.html" style="color:var(--teal);font-weight:700">página de donativos</a>.</div>
+        <summary>¿La Ley 60 y el Act 60 son lo mismo?</summary>
+        <div class="a">Sí. La Ley 60-2019 y el Act 60-2019 son el nombre en español y en inglés del Código de Incentivos de Puerto Rico, del 1 de julio de 2019. Esta guía y la guía en inglés en /act-60 describen la misma organización y la misma inscripción de 2026.</div>
       </details>
       <details>
-        <summary>¿A quién debo consultar sobre si un donativo cumple mi decreto de la Ley 60?</summary>
-        <div class="a">Revisa la <a href="https://docs.pr.gov/files/DDEC/Aviso%20Público/Carta%20Circular%20DDEC%20NÚM.%202026-001%20(OIN)%20Donaciones%20IRI%20-%201.12.26.pdf" style="color:var(--teal);font-weight:700" target="_blank" rel="noopener">carta circular oficial del DDEC</a> y la <a href="https://cecflpr.org/assets/files/Listado_OSFL-Erradicacion_Infantil%28Ley60%29.pdf" style="color:var(--teal);font-weight:700" target="_blank" rel="noopener">lista oficial de la CECFL</a>, y confirma con tu CPA o asesor legal los requisitos que aplican a tu decreto. Podemos darte la información de nuestra inscripción, el EIN y los recibos; no podemos asesorar sobre tu situación contributiva personal.</div>
+        <summary>¿Esta guía cubre los decretos de negocio?</summary>
+        <div class="a">No. La Carta Circular 2026-001, que es la que sigue esta guía, habla de la aportación de los individuos residentes inversionistas. Si tienes un decreto de negocio o de servicios de exportación, pregúntale a tu CPA qué exige ese decreto antes de donar.</div>
       </details>
     </div>
   </div>
 </section>
 
-<section id="contacto" style="padding-top:0">
+<section class="guide" id="contacto">
   <div class="wrap prose">
     <div class="section-head">
       <div class="eyebrow">Hablemos</div>
-      <h2>Contacto</h2>
+      <h2>Dona, o pide la carta</h2>
     </div>
-    <p>Podemos compartir la información de nuestra inscripción, el EIN y los recibos. No podemos asesorar sobre tu situación contributiva personal. Confirma con tu CPA o asesor legal los requisitos que aplican a tu decreto.</p>
-    <p>P.O. Box 1986, Luquillo, PR 00773 · <a href="tel:+18588997787">(858) 899-7787</a> · <a href="mailto:info@techmyschool.org">info@techmyschool.org</a></p>
+    <p>Podemos compartir la información de nuestra inscripción, el EIN y los recibos. No podemos asesorar sobre tu situación contributiva. Confirma con tu CPA o asesor legal los requisitos que aplican a tu decreto.</p>
+    <p>Tech My School Inc. · P.O. Box 1986, Luquillo, PR 00773 · <a href="tel:+18588997787">(858) 899-7787</a> · <a href="mailto:info@techmyschool.org">info@techmyschool.org</a></p>
     <div class="cta-row">
       <a class="btn btn-teal" href="donate.html">Donar</a>
-      <a class="btn btn-green" href="contact.html">Contacto</a>
+      <a class="btn btn-green" href="mailto:info@techmyschool.org?subject=Guia%20para%20donantes%20Ley%2060">Escribir a info@techmyschool.org</a>
     </div>
+    <p style="margin-top:18px">English guide: <a href="/act-60">Act 60 donor guide for a nonprofit in Puerto Rico</a>.</p>
   </div>
 </section>
 
