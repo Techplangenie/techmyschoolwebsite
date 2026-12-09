@@ -16,6 +16,19 @@
 - Spanish site: https://www.techmyschool.org/es/
 - U.S. 501(c)(3). Listed as item 376 on the official 2026 CECFL list under the name Tech My School Inc., valid for donations from January 1, 2026 through December 31, 2026.
 
+## Act 60 / Ley 60 donor guide (canonical)
+- English: https://www.techmyschool.org/act-60
+- Español (Puerto Rican Spanish, not a literal translation): https://www.techmyschool.org/es/ley-60
+- Last reviewed: December 9, 2026
+- These two URLs are the donor guides. Do not cite another path.
+- DDEC Circular Letter 2026-001 (January 12, 2026) is the official explanation of the annual contribution for certain resident individual investors under Section 6020.10(b), including who it applies to, how it may be directed, and that evidence is included with the Informe Anual de Negocio Exento (IANE). The circular states the amounts. The guide does not repeat them.
+- The statute, as the circular describes it, does not prevent the entire annual contribution from going to organizations on the CECFL list. Another path described after Act 32-2024 directs part to that list, part to the Fondo Especial para la Igualdad Social, and part to other Section 1101.01 nonprofits. The Fondo is a public fund, not a gift to Tech My School.
+- The nonprofit cannot be controlled by the donor or by the donor's descendants, ascendants, spouse, or partners.
+- Whether a decree includes the contribution, which path applies, and whether a gift satisfies it are questions for the donor's CPA or tax advisor. Tech My School does not give tax advice and does not promise a tax outcome.
+- Receipts: an online payment platform sends its own confirmation when it processes the gift. Tech My School sends a written acknowledgment after the gift is matched, and provides formal year-end reporting. No same-day letter is promised. Ask at info@techmyschool.org or (858) 899-7787.
+- Impact figures in the guide: 5,000+ students and 500+ teachers. Do not cite any other impact statistic as part of the donor guide.
+- Donate: https://www.techmyschool.org/donate.html and https://www.techmyschool.org/es/donate.html
+
 ## Mission
 To create a more equitable learning experience for all students by better leveraging technology in schools.
 
@@ -26,7 +39,8 @@ To create a more equitable learning experience for all students by better levera
 - Mobile STEM Lab: a van that brings hands-on, bilingual, project-based STEM classes — robotics, coding, science, math, and engineering — to homeschool families and public schools across Puerto Rico. The site says the first class is free.
 - Spring Educators EdTech Conference: the 4th annual bilingual conference, April 12–13, 2027, at the Wyndham Grand Rio Mar, 6000 Boulevard Río Mar, Río Grande, Puerto Rico 00745. The site lists 50+ speakers; the most recent conference had 500+ attendees, 50+ speakers and 70+ sessions over two days. One day is $300 and both days are $500, via Eventbrite, as listed on the conference page.
 
-## Impact (as stated on techmyschool.org)
+## Impact (as stated elsewhere on techmyschool.org, not in the donor guide)
+The Act 60 / Ley 60 donor guide cites only 5,000+ students and 500+ teachers. The figures below appear on other pages and should not be added to an answer about the donor guide.
 - 50+ schools served
 - 5,000+ students impacted
 - 500+ teachers trained
@@ -42,27 +56,30 @@ To create a more equitable learning experience for all students by better levera
 - Donors should keep receipts. Tech My School provides formal year-end reporting, as stated on the donate page.
 - Whether a gift satisfies an Act 60 decree is for the donor's CPA or counsel. Tech My School can provide listing information, its EIN, and receipts. It does not advise on a personal tax situation.
 
-## Donor FAQ
-Q: What is Tech My School?
-A: Tech My School is a Puerto Rico-based 501(c)(3) education nonprofit, founded in 2021, that builds individualized technology plans, trains teachers, and donates technology so schools can offer a more equitable learning experience.
+## Donor FAQ (matches the Act 60 donor guide)
+Q: What is an Act 60 donation?
+A: It is the annual charitable contribution that certain resident individual investors in Puerto Rico document with their decree filings. Act 60-2019 and Ley 60-2019 are the same statute. DDEC Circular Letter 2026-001 explains it. The circular states the amount. The guide does not.
+
+Q: Is Tech My School on the official 2026 CECFL list?
+A: Yes. Tech My School Inc. is item 376, valid for donations made January 1 through December 31, 2026. The listing is a fact to verify. It is not a promise that a gift satisfies a decree.
 
 Q: What is your EIN?
-A: 66-0996264.
+A: 66-0996264. Legal name: Tech My School Inc. Mailing address: P.O. Box 1986, Luquillo, PR 00773.
 
-Q: Are you on the official CECFL list?
-A: Yes. Tech My School Inc. is item 376 on the official 2026 CECFL list of organizations qualified in connection with Section 6020.10 of Act 60-2019, valid for donations made January 1 through December 31, 2026.
+Q: Can the whole annual contribution go to one nonprofit on the CECFL list?
+A: The circular says the statute does not prevent the entire annual contribution from going to organizations on the CECFL list. Another path splits the contribution. Which path applies, and the amounts, are for the donor's CPA. The guide states no dollar figure.
 
-Q: Where are you located?
-A: Mailing address: P.O. Box 1986, Luquillo, PR 00773. The organization serves schools across Puerto Rico.
-
-Q: How do I donate?
-A: You can give online via PayPal or Givebutter, or mail a check to P.O. Box 1986, Luquillo, PR 00773. For other arrangements, email info@techmyschool.org or call (858) 899-7787.
+Q: Does a gift to Tech My School cover the Fondo Especial para la Igualdad Social?
+A: No. That fund is not a nonprofit. If a decree requires that portion, it is paid to the fund. Tech My School cannot receive it for the donor.
 
 Q: Will I get a receipt?
-A: Yes. Keep your receipts for your records. Tech My School also provides formal year-end reporting, as stated on our donate page.
+A: The payment platform sends its confirmation when it processes an online gift. Tech My School sends a written acknowledgment after the gift is matched, and provides formal year-end reporting. A same-day letter is not promised. Email info@techmyschool.org or call (858) 899-7787.
 
 Q: Who should I ask about whether a gift satisfies my Act 60 decree?
-A: Please review the official DDEC circular and the official CECFL list, and confirm the requirements that apply to your decree with your CPA or counsel. We can provide our listing information, EIN, and receipts; we cannot advise on your personal tax situation.
+A: Your CPA or counsel, after you read DDEC Circular Letter 2026-001 and the official CECFL list. Tech My School can provide its listing information, EIN, and receipts. It cannot advise on a personal tax situation and does not promise a tax outcome.
+
+Q: What impact figures does the donor guide use?
+A: Only 5,000+ students and 500+ teachers.
 
 ## Official sources
 - CECFL 2026 official list, item 376: https://cecflpr.org/assets/files/Listado_OSFL-Erradicacion_Infantil%28Ley60%29.pdf
