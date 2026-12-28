@@ -33,6 +33,7 @@
   :root{--navy:#3a3a3a;--navy-deep:#0e3320;--teal:#00b050;--teal-dark:#00913f;--green:#029ec5;--green-soft:#e2f4f9;--teal-soft:#e4f7eb;--paper:#f8fafb;--ink:#1c2b39;--ink-soft:#54697c;--card:#fff;--radius:18px;--radius-lg:26px;--maxw:1200px;--shadow:0 2px 20px rgba(40,40,40,.09)}
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
+  [id]{scroll-margin-top:104px}
   body{font-family:'Inter',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
   h1,h2,h3,h4{font-family:'Roboto Slab',serif;line-height:1.18;letter-spacing:-.01em}
   img{max-width:100%;display:block}
@@ -177,6 +178,21 @@
   .lang-switch{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(255,255,255,.45);border-radius:100px;padding:5px 12px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;letter-spacing:.04em;color:inherit;white-space:nowrap}
   .lang-switch:hover{border-color:currentColor}
   header.scrolled .lang-switch{border-color:rgba(40,40,40,.28)}
+  .credentials{padding:48px 0 8px}
+  .credentials .section-head{margin-bottom:28px}
+  .cred-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .cred-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px 24px 24px;border-top:5px solid var(--teal);display:flex;flex-direction:column}
+  .cred-card:nth-child(2){border-top-color:var(--green)}
+  .cred-card:nth-child(3){border-top-color:#f2b632}
+  .cred-card .k{display:inline-grid;place-items:center;align-self:flex-start;font-family:'Montserrat',sans-serif;font-weight:800;font-size:12px;letter-spacing:.04em;color:#fff;background:var(--teal);padding:5px 12px;border-radius:100px;margin-bottom:14px}
+  .cred-card:nth-child(2) .k{background:var(--green)}
+  .cred-card:nth-child(3) .k{background:#b8860b}
+  .cred-card h3{font-size:18px;color:var(--navy);margin-bottom:8px}
+  .cred-card p{font-size:14.5px;color:var(--ink-soft);flex:1;margin-bottom:18px}
+  .cred-card .btn{justify-content:center;width:100%;text-align:center}
+  .cred-note{margin-top:18px;font-size:13.5px;color:var(--ink-soft)}
+  @media(max-width:980px){.cred-grid{grid-template-columns:1fr}}
+  @media(max-width:720px){.credentials{padding:36px 0 0}}
 </style>
 <style>
 /* ===== Mega menu ===== */
@@ -339,6 +355,38 @@
     </div>
   </div>
 </div>
+
+<!-- CREDENTIALS -->
+<section class="credentials" id="credentials">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Credenciales</div>
+      <h2>Documentos oficiales que los donantes pueden revisar.</h2>
+      <p>Tech My School, Inc. está reconocida como organización 501(c)(3) por el IRS, reconocida como exenta bajo la Sección 1101.01 de Puerto Rico y figura en la lista de la CECFL. Abre cada documento oficial abajo.</p>
+    </div>
+    <div class="cred-grid">
+      <article class="cred-card reveal">
+        <span class="k">IRS</span>
+        <h3>Carta de determinación 501(c)(3)</h3>
+        <p>Carta del IRS que reconoce a Tech My School, Inc. como exenta bajo la Sección 501(c)(3) del Código de Rentas Internas. EIN 66-0996264.</p>
+        <a class="btn btn-teal" href="/documents/Tech-My-School-IRS-501c3-determination-letter.pdf" target="_blank" rel="noopener">Ver carta 501(c)(3) <span class="arrow">→</span></a>
+      </article>
+      <article class="cred-card reveal">
+        <span class="k">Puerto Rico</span>
+        <h3>Exención Sección 1101.01</h3>
+        <p>Carta del Departamento de Hacienda de Puerto Rico que reconoce la exención bajo la Sección 1101.01(a)(2) del Código de Rentas Internas para un Nuevo Puerto Rico.</p>
+        <a class="btn btn-green" href="/documents/Tech-My-School-Puerto-Rico-1101.01-exemption-letter.pdf" target="_blank" rel="noopener">Ver carta 1101.01 <span class="arrow">→</span></a>
+      </article>
+      <article class="cred-card reveal">
+        <span class="k">CECFL 2026</span>
+        <h3>Lista oficial, n.º 376</h3>
+        <p>Tech My School Inc es el n.º 376 en la página 25 de la lista oficial CECFL 2026 de entidades cualificadas para recibir fondos bajo la Ley 60-2019. El botón abre esa página.</p>
+        <a class="btn btn-teal" href="/documents/CECFL-2026-qualified-entities-list.pdf#page=25" target="_blank" rel="noopener">Ver lista CECFL, n.º 376 <span class="arrow">→</span></a>
+      </article>
+    </div>
+    <p class="cred-note reveal">Los donantes deben confirmar su tratamiento contributivo con su CPA o asesor legal.</p>
+  </div>
+</section>
 
 <!-- WHY -->
 <section>
