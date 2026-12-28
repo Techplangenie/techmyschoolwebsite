@@ -118,13 +118,17 @@
   .tier p{color:var(--ink-soft);font-size:14.5px;flex:1}
   .tier.featured{outline:3px solid var(--green);position:relative}
   .tier.featured::after{content:"Most donations received";position:absolute;top:14px;right:14px;z-index:2;background:var(--green);color:#fff;font-size:12px;font-weight:700;padding:5px 14px;border-radius:100px;font-family:'Montserrat',sans-serif}
-  .pay-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .pay-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
   .pay-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px 24px 24px;border-top:5px solid var(--teal);display:flex;flex-direction:column}
   .pay-card:nth-child(2){border-top-color:var(--green)}
   .pay-card:nth-child(3){border-top-color:#f2b632}
-  .pay-card .k{display:inline-grid;place-items:center;align-self:flex-start;font-family:'Montserrat',sans-serif;font-weight:800;font-size:12px;letter-spacing:.04em;color:#fff;background:var(--teal);padding:5px 12px;border-radius:100px;margin-bottom:14px}
+  .pay-top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:40px;margin-bottom:14px}
+  .pay-card .k{display:inline-grid;place-items:center;align-self:center;font-family:'Montserrat',sans-serif;font-weight:800;font-size:12px;letter-spacing:.04em;color:#fff;background:var(--teal);padding:5px 12px;border-radius:100px;margin-bottom:0}
   .pay-card:nth-child(2) .k{background:var(--green)}
   .pay-card:nth-child(3) .k{background:#b8860b}
+  .pay-logo{display:block;height:28px;width:auto;max-width:min(168px,62%);object-fit:contain;object-position:right center}
+  .pay-logo.popular{height:26px;max-width:min(176px,64%)}
+  .pay-mail-icon{display:block;width:36px;height:36px;flex:0 0 auto}
   .pay-card h3{font-size:18px;color:var(--navy);margin-bottom:8px}
   .pay-card p{font-size:14.5px;color:var(--ink-soft);margin-bottom:16px}
   .pay-card .btn{justify-content:center;width:100%;margin-top:auto}
@@ -621,13 +625,19 @@
     </div>
     <div class="pay-grid">
       <article class="pay-card reveal">
-        <span class="k">1</span>
+        <div class="pay-top">
+          <span class="k">1</span>
+          <img class="pay-logo" src="/assets/paypal-logo.svg" alt="PayPal" width="123" height="30">
+        </div>
         <h3>Tarjeta de crédito vía PayPal</h3>
         <p>Dona en línea con tarjeta de crédito a través de PayPal.</p>
         <a class="btn btn-teal" href="https://www.paypal.com/donate/?hosted_button_id=9U9P783U5GLAE" target="_blank" rel="noopener">Donar con PayPal <span class="arrow">→</span></a>
       </article>
       <article class="pay-card reveal">
-        <span class="k">2</span>
+        <div class="pay-top">
+          <span class="k">2</span>
+          <img class="pay-logo popular" src="/assets/banco-popular-logo.svg" alt="Banco Popular de Puerto Rico" width="147" height="26">
+        </div>
         <h3>Transferencia bancaria</h3>
         <ul class="pay-details">
           <li><span>Beneficiario</span>Tech My School Inc.</li>
@@ -639,7 +649,10 @@
         </ul>
       </article>
       <article class="pay-card reveal">
-        <span class="k">3</span>
+        <div class="pay-top">
+          <span class="k">3</span>
+          <img class="pay-mail-icon" src="/assets/mail-check-icon.svg" alt="" width="36" height="36">
+        </div>
         <h3>Cheque por correo</h3>
         <ul class="pay-details">
           <li><span>Pagadero a</span>Tech My School</li>
