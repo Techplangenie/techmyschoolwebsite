@@ -118,9 +118,20 @@
   .tier p{color:var(--ink-soft);font-size:14.5px;flex:1}
   .tier.featured{outline:3px solid var(--green);position:relative}
   .tier.featured::after{content:"Most donations received";position:absolute;top:14px;right:14px;z-index:2;background:var(--green);color:#fff;font-size:12px;font-weight:700;padding:5px 14px;border-radius:100px;font-family:'Montserrat',sans-serif}
-  .methods{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-  .methods a:hover{background:var(--teal);color:#fff}
-  .methods a,.methods span{background:var(--card);border-radius:100px;padding:10px 22px;font-size:14px;font-weight:600;color:var(--navy);box-shadow:var(--shadow)}
+  .pay-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .pay-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px 24px 24px;border-top:5px solid var(--teal);display:flex;flex-direction:column}
+  .pay-card:nth-child(2){border-top-color:var(--green)}
+  .pay-card:nth-child(3){border-top-color:#f2b632}
+  .pay-card .k{display:inline-grid;place-items:center;align-self:flex-start;font-family:'Montserrat',sans-serif;font-weight:800;font-size:12px;letter-spacing:.04em;color:#fff;background:var(--teal);padding:5px 12px;border-radius:100px;margin-bottom:14px}
+  .pay-card:nth-child(2) .k{background:var(--green)}
+  .pay-card:nth-child(3) .k{background:#b8860b}
+  .pay-card h3{font-size:18px;color:var(--navy);margin-bottom:8px}
+  .pay-card p{font-size:14.5px;color:var(--ink-soft);margin-bottom:16px}
+  .pay-card .btn{justify-content:center;width:100%;margin-top:auto}
+  .pay-details{list-style:none;display:flex;flex-direction:column;gap:10px;margin:0}
+  .pay-details li{font-size:14.5px;color:var(--ink);line-height:1.45}
+  .pay-details span{display:block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:2px}
+  @media(max-width:980px){.pay-grid{grid-template-columns:1fr}}
   .act60{background:var(--navy-deep);color:#fff;border-radius:44px;margin:0 16px}
   .act60 .cecfl{position:absolute;top:0;right:24px;width:150px;height:150px;border-radius:50%;box-shadow:0 10px 30px rgba(0,0,0,.4);border:4px solid rgba(255,255,255,.85)}
   @media(max-width:820px){.act60 .cecfl{position:static;width:110px;height:110px;margin-bottom:18px}}
@@ -178,6 +189,21 @@
   .lang-switch{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(255,255,255,.45);border-radius:100px;padding:5px 12px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;letter-spacing:.04em;color:inherit;white-space:nowrap}
   .lang-switch:hover{border-color:currentColor}
   header.scrolled .lang-switch{border-color:rgba(40,40,40,.28)}
+  .credentials{padding:48px 0 8px}
+  .credentials .section-head{margin-bottom:28px}
+  .cred-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .cred-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px 24px 24px;border-top:5px solid var(--teal);display:flex;flex-direction:column}
+  .cred-card:nth-child(2){border-top-color:var(--green)}
+  .cred-card:nth-child(3){border-top-color:#f2b632}
+  .cred-card .k{display:inline-grid;place-items:center;align-self:flex-start;font-family:'Montserrat',sans-serif;font-weight:800;font-size:12px;letter-spacing:.04em;color:#fff;background:var(--teal);padding:5px 12px;border-radius:100px;margin-bottom:14px}
+  .cred-card:nth-child(2) .k{background:var(--green)}
+  .cred-card:nth-child(3) .k{background:#b8860b}
+  .cred-card h3{font-size:18px;color:var(--navy);margin-bottom:8px}
+  .cred-card p{font-size:14.5px;color:var(--ink-soft);flex:1;margin-bottom:18px}
+  .cred-card .btn{justify-content:center;width:100%;text-align:center}
+  .cred-note{margin-top:18px;font-size:13.5px;color:var(--ink-soft)}
+  @media(max-width:980px){.cred-grid{grid-template-columns:1fr}}
+  @media(max-width:720px){.credentials{padding:36px 0 0}}
 </style>
 <style>
 /* ===== Mega menu ===== */
@@ -340,6 +366,38 @@
     </div>
   </div>
 </div>
+
+<!-- CREDENTIALS -->
+<section class="credentials" id="credentials">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Nonprofit credentials</div>
+      <h2>Review our official documents.</h2>
+      <p>Tech My School, Inc. is recognized as a 501(c)(3) organization by the IRS, recognized as exempt under Puerto Rico Section 1101.01, and listed by the CECFL. Open each official document below.</p>
+    </div>
+    <div class="cred-grid">
+      <article class="cred-card reveal">
+        <span class="k">IRS</span>
+        <h3>501(c)(3) determination letter</h3>
+        <p>IRS letter recognizing Tech My School, Inc. as exempt under Internal Revenue Code Section 501(c)(3). EIN 66-0996264.</p>
+        <a class="btn btn-teal" href="/documents/Tech-My-School-IRS-501c3-determination-letter.pdf" target="_blank" rel="noopener">View 501(c)(3) letter <span class="arrow">→</span></a>
+      </article>
+      <article class="cred-card reveal">
+        <span class="k">Puerto Rico</span>
+        <h3>Section 1101.01 exemption</h3>
+        <p>Puerto Rico Department of the Treasury letter recognizing exemption under Section 1101.01(a)(2) of the Internal Revenue Code for a New Puerto Rico.</p>
+        <a class="btn btn-green" href="/documents/Tech-My-School-Puerto-Rico-1101.01-exemption-letter.pdf" target="_blank" rel="noopener">View 1101.01 letter <span class="arrow">→</span></a>
+      </article>
+      <article class="cred-card reveal">
+        <span class="k">CECFL 2026</span>
+        <h3>Official list, item 376</h3>
+        <p>Tech My School Inc is item 376 on page 25 of the official 2026 CECFL list of entities qualified to receive funds under Act 60-2019. The button opens that page.</p>
+        <a class="btn btn-teal" href="/documents/CECFL-2026-qualified-entities-list.pdf#page=25" target="_blank" rel="noopener">View CECFL list, item 376 <span class="arrow">→</span></a>
+      </article>
+    </div>
+    <p class="cred-note reveal">Donors should confirm their tax treatment with their CPA or counsel.</p>
+  </div>
+</section>
 
 <!-- WHY -->
 <section>
@@ -556,19 +614,38 @@
         <a class="btn btn-teal" href="https://www.paypal.com/donate/?hosted_button_id=9U9P783U5GLAE" target="_blank" rel="noopener">Give <span class="arrow">→</span></a>
       </div>
     </div>
-    <div class="donate-cta reveal">
-      <div class="bg"></div>
-      <div class="scrim"></div>
-      <div class="body">
-        <div>
-          <h3>Ready to make an impact?</h3>
-          <p>Give in the way that works for you — every method below reaches our schools.</p>
-          <div class="methods" style="margin-top:16px">
-            <a href="https://cash.app/$techmyschool" target="_blank" rel="noopener">Cash App ↗</a><a href="https://givebutter.com/donatetechmyschool" target="_blank" rel="noopener">GiveButter ↗</a><span>ATH Móvil: <strong>/techmyschool</strong></span>
-          </div>
-        </div>
-        <a class="btn btn-white" href="https://www.paypal.com/donate/?hosted_button_id=9U9P783U5GLAE" target="_blank" rel="noopener">Donate via PayPal <span class="arrow">→</span></a>
-      </div>
+    <div class="section-head reveal" id="give" style="margin-top:12px">
+      <div class="eyebrow">Ways to give</div>
+      <h2>Three ways to send a gift.</h2>
+      <p>Give by credit card through PayPal, by bank wire, or by mailing a check.</p>
+    </div>
+    <div class="pay-grid">
+      <article class="pay-card reveal">
+        <span class="k">1</span>
+        <h3>Credit card via PayPal</h3>
+        <p>Give online with a credit card through PayPal.</p>
+        <a class="btn btn-teal" href="https://www.paypal.com/donate/?hosted_button_id=9U9P783U5GLAE" target="_blank" rel="noopener">Give with PayPal <span class="arrow">→</span></a>
+      </article>
+      <article class="pay-card reveal">
+        <span class="k">2</span>
+        <h3>Bank wire</h3>
+        <ul class="pay-details">
+          <li><span>Beneficiary</span>Tech My School Inc.</li>
+          <li><span>Bank</span>Banco Popular de Puerto Rico</li>
+          <li><span>Bank address</span>209 Avenida Ponce de León, San Juan, PR 00918, USA</li>
+          <li><span>SWIFT/BIC</span>BPPRPRSX</li>
+          <li><span>Account #</span>338493053</li>
+          <li><span>Routing #</span>021502011</li>
+        </ul>
+      </article>
+      <article class="pay-card reveal">
+        <span class="k">3</span>
+        <h3>Mail a check</h3>
+        <ul class="pay-details">
+          <li><span>Payable to</span>Tech My School</li>
+          <li><span>Mail to</span>P.O. Box 1986, Luquillo, PR 00773</li>
+        </ul>
+      </article>
     </div>
   </div>
 </section>
