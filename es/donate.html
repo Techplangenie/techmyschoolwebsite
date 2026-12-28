@@ -118,9 +118,20 @@
   .tier p{color:var(--ink-soft);font-size:14.5px;flex:1}
   .tier.featured{outline:3px solid var(--green);position:relative}
   .tier.featured::after{content:"Most donations received";position:absolute;top:14px;right:14px;z-index:2;background:var(--green);color:#fff;font-size:12px;font-weight:700;padding:5px 14px;border-radius:100px;font-family:'Montserrat',sans-serif}
-  .methods{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-  .methods a:hover{background:var(--teal);color:#fff}
-  .methods a,.methods span{background:var(--card);border-radius:100px;padding:10px 22px;font-size:14px;font-weight:600;color:var(--navy);box-shadow:var(--shadow)}
+  .pay-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .pay-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px 24px 24px;border-top:5px solid var(--teal);display:flex;flex-direction:column}
+  .pay-card:nth-child(2){border-top-color:var(--green)}
+  .pay-card:nth-child(3){border-top-color:#f2b632}
+  .pay-card .k{display:inline-grid;place-items:center;align-self:flex-start;font-family:'Montserrat',sans-serif;font-weight:800;font-size:12px;letter-spacing:.04em;color:#fff;background:var(--teal);padding:5px 12px;border-radius:100px;margin-bottom:14px}
+  .pay-card:nth-child(2) .k{background:var(--green)}
+  .pay-card:nth-child(3) .k{background:#b8860b}
+  .pay-card h3{font-size:18px;color:var(--navy);margin-bottom:8px}
+  .pay-card p{font-size:14.5px;color:var(--ink-soft);margin-bottom:16px}
+  .pay-card .btn{justify-content:center;width:100%;margin-top:auto}
+  .pay-details{list-style:none;display:flex;flex-direction:column;gap:10px;margin:0}
+  .pay-details li{font-size:14.5px;color:var(--ink);line-height:1.45}
+  .pay-details span{display:block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:2px}
+  @media(max-width:980px){.pay-grid{grid-template-columns:1fr}}
   .act60{background:var(--navy-deep);color:#fff;border-radius:44px;margin:0 16px}
   .act60 .cecfl{position:absolute;top:0;right:24px;width:150px;height:150px;border-radius:50%;box-shadow:0 10px 30px rgba(0,0,0,.4);border:4px solid rgba(255,255,255,.85)}
   @media(max-width:820px){.act60 .cecfl{position:static;width:110px;height:110px;margin-bottom:18px}}
@@ -603,19 +614,38 @@
         <a class="btn btn-teal" href="https://www.paypal.com/donate/?hosted_button_id=9U9P783U5GLAE" target="_blank" rel="noopener">Donar <span class="arrow">→</span></a>
       </div>
     </div>
-    <div class="donate-cta reveal">
-      <div class="bg"></div>
-      <div class="scrim"></div>
-      <div class="body">
-        <div>
-          <h3>¿Listo para hacer impacto?</h3>
-          <p>Dona de la manera que mejor te funcione — todos estos métodos llegan a nuestras escuelas.</p>
-          <div class="methods" style="margin-top:16px">
-            <a href="https://cash.app/$techmyschool" target="_blank" rel="noopener">Cash App ↗</a><a href="https://givebutter.com/donatetechmyschool" target="_blank" rel="noopener">GiveButter ↗</a><span>ATH Móvil: <strong>/techmyschool</strong></span>
-          </div>
-        </div>
-        <a class="btn btn-white" href="https://www.paypal.com/donate/?hosted_button_id=9U9P783U5GLAE" target="_blank" rel="noopener">Dona con PayPal <span class="arrow">→</span></a>
-      </div>
+    <div class="section-head reveal" id="give" style="margin-top:12px">
+      <div class="eyebrow">Formas de donar</div>
+      <h2>Tres maneras de enviar un donativo.</h2>
+      <p>Dona con tarjeta de crédito a través de PayPal, por transferencia bancaria o enviando un cheque por correo.</p>
+    </div>
+    <div class="pay-grid">
+      <article class="pay-card reveal">
+        <span class="k">1</span>
+        <h3>Tarjeta de crédito vía PayPal</h3>
+        <p>Dona en línea con tarjeta de crédito a través de PayPal.</p>
+        <a class="btn btn-teal" href="https://www.paypal.com/donate/?hosted_button_id=9U9P783U5GLAE" target="_blank" rel="noopener">Donar con PayPal <span class="arrow">→</span></a>
+      </article>
+      <article class="pay-card reveal">
+        <span class="k">2</span>
+        <h3>Transferencia bancaria</h3>
+        <ul class="pay-details">
+          <li><span>Beneficiario</span>Tech My School Inc.</li>
+          <li><span>Banco</span>Banco Popular de Puerto Rico</li>
+          <li><span>Dirección del banco</span>209 Avenida Ponce de León, San Juan, PR 00918, USA</li>
+          <li><span>SWIFT/BIC</span>BPPRPRSX</li>
+          <li><span>Núm. de cuenta</span>338493053</li>
+          <li><span>Núm. de ruta</span>021502011</li>
+        </ul>
+      </article>
+      <article class="pay-card reveal">
+        <span class="k">3</span>
+        <h3>Cheque por correo</h3>
+        <ul class="pay-details">
+          <li><span>Pagadero a</span>Tech My School</li>
+          <li><span>Enviar a</span>P.O. Box 1986, Luquillo, PR 00773</li>
+        </ul>
+      </article>
     </div>
   </div>
 </section>
