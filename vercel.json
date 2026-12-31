@@ -2,6 +2,26 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/podcasts",
+      "destination": "/podcasts.html",
+      "permanent": true
+    },
+    {
+      "source": "/podcasts/",
+      "destination": "/podcasts.html",
+      "permanent": true
+    },
+    {
+      "source": "/es/podcasts",
+      "destination": "/es/podcasts.html",
+      "permanent": true
+    },
+    {
+      "source": "/es/podcasts/",
+      "destination": "/es/podcasts.html",
+      "permanent": true
+    },
+    {
       "source": "/about",
       "destination": "/about.html",
       "permanent": true

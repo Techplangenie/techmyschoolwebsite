@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pódcasts — Tech My School</title>
+<link rel="icon" type="image/png" href="/assets/logo-circle.png">
+<meta name="description" content="Conversaciones publicadas en pódcasts con Robby Cobbs, CEO y fundador de Tech My School y creador de Tech Plan Genie.">
+<link rel="alternate" hreflang="en" href="https://www.techmyschool.org/podcasts.html">
+<link rel="alternate" hreflang="es" href="https://www.techmyschool.org/es/podcasts.html">
+<link rel="alternate" hreflang="x-default" href="https://www.techmyschool.org/podcasts.html">
+<link rel="canonical" href="https://www.techmyschool.org/es/podcasts.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tech My School">
+<meta property="og:title" content="Pódcasts — Tech My School">
+<meta property="og:description" content="Conversaciones publicadas en pódcasts con Robby Cobbs, CEO y fundador de Tech My School y creador de Tech Plan Genie.">
+<meta property="og:url" content="https://www.techmyschool.org/es/podcasts.html">
+<meta property="og:image" content="https://www.techmyschool.org/assets/og-image-2026.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Tech My School">
+<meta property="og:locale" content="es_PR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@techmyschool">
+<meta name="twitter:title" content="Pódcasts — Tech My School">
+<meta name="twitter:description" content="Conversaciones publicadas en pódcasts con Robby Cobbs, CEO y fundador de Tech My School y creador de Tech Plan Genie.">
+<meta name="twitter:image" content="https://www.techmyschool.org/assets/og-image-2026.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Roboto+Slab:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+  :root{--navy:#3a3a3a;--navy-deep:#0e3320;--teal:#00b050;--teal-dark:#00913f;--green:#029ec5;--green-soft:#e2f4f9;--teal-soft:#e4f7eb;--paper:#f8fafb;--ink:#1c2b39;--ink-soft:#54697c;--card:#fff;--radius:18px;--radius-lg:26px;--maxw:1200px;--shadow:0 2px 20px rgba(40,40,40,.09)}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  [id]{scroll-margin-top:104px}
+  body{font-family:'Inter',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4{font-family:'Roboto Slab',serif;line-height:1.18;letter-spacing:-.01em}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  section{padding:88px 0}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:20px}
+  .eyebrow::before{content:"";width:24px;height:3px;background:var(--green);border-radius:2px}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 28px;border-radius:100px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:15.5px;transition:transform .2s,box-shadow .2s;cursor:pointer;border:none}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-teal{background:var(--teal);color:#fff}
+  .btn-teal:hover{box-shadow:0 8px 24px rgba(0,176,80,.4)}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-white{background:#fff;color:var(--navy)}
+  .section-head{max-width:760px;margin-bottom:36px}
+  .section-head h2{font-size:clamp(28px,4vw,44px);font-weight:800;color:var(--navy);margin-bottom:14px}
+  .section-head p{font-size:17px;color:var(--ink-soft)}
+  header{position:fixed;top:0;left:0;right:0;z-index:100;transition:.3s}
+  header.scrolled{background:rgba(255,255,255,.92);backdrop-filter:blur(16px);box-shadow:0 1px 0 rgba(40,40,40,.1)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:var(--maxw);margin:0 auto}
+  .logo img{height:52px;width:auto}
+  .logo .white-bg{background:transparent;border-radius:12px;padding:6px 12px;transition:.3s;display:inline-block}
+  header:not(.scrolled) .logo .white-bg{background:rgba(255,255,255,.92)}
+  .nav-links{display:flex;align-items:center;gap:30px;list-style:none}
+  .nav-links a{font-family:'Montserrat',sans-serif;font-weight:600;font-size:14.5px;color:var(--navy);position:relative;padding:4px 0}
+  .nav-links a:not(.btn)::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2.5px;background:var(--teal);transition:width .25s}
+  .nav-links a:not(.btn):hover::after{width:100%}
+  .nav-links .btn{padding:11px 24px;font-size:14.5px}
+  header:not(.scrolled) .nav-links a:not(.btn){color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.4)}
+  .hamburger{display:none;background:none;border:none;cursor:pointer;padding:8px;z-index:110}
+  .hamburger span{display:block;width:24px;height:2.5px;background:var(--navy);margin:5px 0;border-radius:2px}
+  header:not(.scrolled) .hamburger span{background:#fff}
+  .page-hero{position:relative;min-height:52vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+  .page-hero .bg{position:absolute;inset:0;background:url('/assets/photo-media-studio.jpg') center 35%/cover no-repeat}
+  .page-hero .scrim{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,40,24,.92) 0%,rgba(10,40,24,.45) 60%,rgba(10,40,24,.3) 100%)}
+  .page-hero .wrap{position:relative;z-index:2;padding-top:140px;padding-bottom:56px}
+  .page-hero h1{font-size:clamp(36px,5.5vw,60px);font-weight:800;margin-bottom:10px}
+  .page-hero p{font-size:clamp(16px,2vw,19px);color:rgba(255,255,255,.9);max-width:62ch}
+  .intro-copy{max-width:74ch;font-size:17px;color:var(--ink-soft)}
+  .intro-copy p+p{margin-top:14px}
+  .heard-on{padding:36px 0 8px}
+  .heard-on .heard-label{font-family:'Montserrat',sans-serif;font-weight:700;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:16px}
+  .heard-logos{display:flex;flex-wrap:wrap;gap:12px}
+  .heard-logos a{display:grid;place-items:center;width:72px;height:72px;border-radius:16px;background:#fff;box-shadow:var(--shadow);overflow:hidden;transition:transform .2s}
+  .heard-logos a:hover{transform:translateY(-2px)}
+  .heard-logos a:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+  .heard-logos img{width:72px;height:72px;object-fit:cover}
+  .pod-card.highlight{box-shadow:0 0 0 3px var(--teal),var(--shadow)}
+  .filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 12px}
+  .filter-bar button{border:1px solid rgba(14,51,32,.16);background:#fff;color:var(--navy);border-radius:100px;padding:10px 16px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:13.5px;cursor:pointer}
+  .filter-bar button[aria-pressed="true"]{background:var(--navy-deep);color:#fff;border-color:var(--navy-deep)}
+  .filter-bar button:focus-visible,.listen-btn:focus-visible,.nav-links a:focus-visible,.lang-switch:focus-visible,.btn:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+  .result-count{font-size:14px;color:var(--ink-soft);margin-bottom:24px}
+  .pod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .pod-card{background:var(--card);border-radius:var(--radius-lg);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+  .pod-card[hidden]{display:none}
+  .pod-card img{width:100%;aspect-ratio:1;object-fit:cover;background:#eef3f0}
+  .pod-body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .pod-badges{display:flex;flex-wrap:wrap;gap:8px}
+  .topic-chip,.lang-chip{display:inline-flex;align-items:center;border-radius:100px;padding:4px 10px;font-size:12px;font-weight:700;letter-spacing:.02em}
+  .topic-chip{background:var(--teal-soft);color:var(--teal-dark)}
+  .lang-chip{background:var(--green-soft);color:#0b6f88}
+  .pod-card h3{font-size:18px;color:var(--navy)}
+  .pod-title{font-size:15px;font-weight:600;color:var(--ink)}
+  .pod-meta,.pod-hosts{font-size:13.5px;color:var(--ink-soft)}
+  .pod-hosts span{font-weight:600;color:var(--navy)}
+  .pod-desc{font-size:14.5px;color:var(--ink-soft);flex:1}
+  .listen-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+  .listen-btn{display:inline-flex;align-items:center;justify-content:center;border-radius:100px;padding:8px 12px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:12.5px;background:var(--navy-deep);color:#fff}
+  .listen-apple{background:#111}
+  .listen-spotify{background:#1db954;color:#06210f}
+  .listen-youtube{background:#c4302b}
+  .listen-episode{background:var(--teal-dark)}
+  .empty-filter{display:none;padding:28px;border-radius:var(--radius);background:#fff;box-shadow:var(--shadow);color:var(--ink-soft)}
+  .empty-filter.show{display:block}
+  .cta-band{position:relative;border-radius:var(--radius-lg);overflow:hidden;color:#fff}
+  .cta-band .bg{position:absolute;inset:0;background:url('/assets/students-classroom.jpg') center 30%/cover}
+  .cta-band .scrim{position:absolute;inset:0;background:linear-gradient(95deg,rgba(0,145,63,.94),rgba(10,40,24,.75))}
+  .cta-band .body{position:relative;z-index:2;padding:48px 52px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  .cta-band h3{font-size:26px;font-weight:800;margin-bottom:8px}
+  .cta-band p{color:rgba(255,255,255,.85);font-size:15.5px;max-width:56ch}
+  footer{background:var(--navy-deep);color:#fff;padding:64px 0 32px;border-radius:44px 44px 0 0;margin-top:88px}
+  .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px}
+  .foot-grid h4{font-size:14px;color:#8ce8ac;margin-bottom:18px;letter-spacing:.08em;text-transform:uppercase}
+  .foot-grid ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+  .foot-grid a{color:rgba(255,255,255,.75);font-size:14.5px}
+  .foot-grid a:hover{color:#8ce8ac}
+  .foot-brand img{height:56px;width:auto;background:#fff;border-radius:14px;padding:8px 14px}
+  .foot-brand p{color:rgba(255,255,255,.6);font-size:14px;max-width:36ch;margin-top:16px}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:26px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:rgba(255,255,255,.5)}
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}
+  .reveal.in{opacity:1;transform:none}
+  .skip-link{position:absolute;left:16px;top:-48px;background:#fff;color:var(--navy);padding:10px 14px;border-radius:10px;z-index:200;font-weight:700}
+  .skip-link:focus{top:16px}
+  @media(max-width:980px){
+    .pod-grid{grid-template-columns:1fr 1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:720px){
+    section{padding:60px 0}
+    .nav-links{position:fixed;inset:0;top:0;background:var(--navy-deep);flex-direction:column;justify-content:center;gap:30px;transform:translateX(100%);transition:transform .3s}
+    .nav-links.open{transform:none}
+    .nav-links a:not(.btn){color:#fff!important;font-size:18px}
+    .hamburger{display:block}
+    .pod-grid{grid-template-columns:1fr}
+    .cta-band .body{padding:32px 28px}
+  }
+  .lang-switch{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(255,255,255,.45);border-radius:100px;padding:5px 12px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;letter-spacing:.04em;color:inherit;white-space:nowrap}
+  .lang-switch:hover{border-color:currentColor}
+  header.scrolled .lang-switch{border-color:rgba(40,40,40,.28)}
+
+</style>
+<style>
+
+.nav-links .caret{font-size:10px;margin-left:6px;opacity:.75}
+.has-menu{position:relative}
+.mega{position:absolute;top:calc(100% + 16px);left:50%;transform:translateX(-50%) translateY(10px);background:#fff;border-radius:18px;box-shadow:0 20px 60px rgba(10,40,24,.25);padding:14px;min-width:330px;display:flex;flex-direction:column;gap:2px;opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease;z-index:120}
+.mega::before{content:"";position:absolute;top:-16px;left:0;right:0;height:16px}
+.mega a{display:block;padding:12px 16px;border-radius:12px;color:var(--navy)!important;text-shadow:none!important;transition:background .15s}
+.mega a:hover{background:var(--teal-soft)}
+.mega a::after{display:none!important}
+.mega strong{display:block;font-family:'Montserrat',sans-serif;font-size:14.5px}
+.mega span:not(.caret){display:block;font-size:12.5px;color:var(--ink-soft);font-weight:400;margin-top:1px}
+@media(hover:hover) and (min-width:721px){.has-menu:hover .mega,.has-menu:focus-within .mega{opacity:1;pointer-events:auto;transform:translateX(-50%) translateY(0)}}
+.has-menu.open .mega{opacity:1;pointer-events:auto;transform:translateX(-50%) translateY(0)}
+@media(max-width:720px){
+  .nav-links{overflow-y:auto;padding:90px 30px 40px;justify-content:flex-start!important;align-items:flex-start!important;gap:22px!important}
+  .has-menu{width:100%}
+  .mega{position:static;transform:none;opacity:1;pointer-events:auto;box-shadow:none;background:transparent;padding:6px 0 8px 14px;min-width:0}
+  .mega a{color:#fff!important;padding:8px 0}
+  .mega a:hover{background:transparent}
+  .mega strong{font-size:15px;color:#8ce8ac}
+  .mega span:not(.caret){color:rgba(255,255,255,.6)}
+}
+@keyframes pageRise{to{opacity:1;transform:none}}
+.page-hero .wrap>*{opacity:0;transform:translateY(26px);animation:pageRise .8s cubic-bezier(.2,.7,.2,1) forwards}
+.page-hero .wrap>*:nth-child(2){animation-delay:.15s}
+.page-hero .wrap>*:nth-child(3){animation-delay:.3s}
+.page-hero .bg{animation:pageKen 14s ease-out both}
+@keyframes pageKen{from{transform:scale(1.1)}to{transform:scale(1)}}
+@media (prefers-reduced-motion: reduce){.page-hero .wrap>*,.page-hero .bg,.reveal{animation:none!important;opacity:1!important;transform:none!important;transition:none!important}}
+
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Pódcasts — Tech My School",
+  "url": "https://www.techmyschool.org/es/podcasts.html",
+  "inLanguage": "es-PR",
+  "description": "Conversaciones publicadas en pódcasts con Robby Cobbs, CEO y fundador de Tech My School y creador de Tech Plan Genie.",
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": 27,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "url": "https://podcasts.apple.com/us/podcast/edtech-avenue-s1-e2-tech-my-school-and-more-with/id6832339265?i=1000810226954",
+        "name": "Edtech Avenue S1 E2 Tech My School and more with Robert Cobbs: An Educational Technology Podcast"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "url": "https://theintrinsicgroup.libsyn.com/small-gutsy-features-tech-my-school-the-foundation-for-our-childrens-future",
+        "name": "Small & Gutsy Features Tech My School, the Foundation for Our Children's Future"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "url": "https://podcasts.apple.com/us/podcast/ep88-transforming-education-through-tech-chats-with/id1716055097?i=1000769850812",
+        "name": "Ep88 Transforming Education through Tech!- Chats with Robbie & Kyle"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "url": "https://podcasters.spotify.com/pod/show/itpexpat/episodes/Tech-MY-School---Changing-Schools-in-Puerto-Rico-and-the-Rest-of-our-World-e3g9ef4",
+        "name": "Tech MY School - Changing Schools in Puerto Rico and the Rest of our World (Ep. 145)"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "url": "https://positivephilter.libsyn.com/bridging-the-digital-divide-empowering-students-through-technology-featuring-robert-cobbs-and-kyle-sumrow",
+        "name": "Bridging the Digital Divide: Empowering Students Through Technology (featuring Robert Cobbs and Kyle Sumrow)"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "url": "https://podcasters.spotify.com/pod/show/rdene915/episodes/ThriveinEDU-Live-with-guest-Robert-Cobbs--CEO-and-Founder-of-Tech-My-School-e3hk80d",
+        "name": "ThriveinEDU Live with guest Robert Cobbs, CEO and Founder of Tech My School"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "url": "https://georgecouros.podbean.com/e/how-a-traveling-teacher-built-tech-my-school-%e2%80%94-robby-cobbs-edtech-journey/",
+        "name": "Robby Cobbs on TechMySchool, Human-Centered EdTech, and the Future of Learning"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "url": "https://podcasters.spotify.com/pod/show/homeschoolyokids/episodes/Why-Puerto-Ricos-Schools-Shocked-This-EdTech-Expert-e3glh4i",
+        "name": "Why Puerto Rico's Schools Shocked This EdTech Expert"
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "url": "https://audioboom.com/posts/8876128",
+        "name": "S4 Ep25: Bringing Modern EdTech to Underserved Schools with Robby Cobbs & Kyle Sumrow of Tech My School"
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "url": "https://podcasts.apple.com/us/podcast/nonprofit-founder-this-is-how-you-scale-for-good/id1761765379?i=1000755527504",
+        "name": "Nonprofit Founder: THIS Is How You Scale For Good"
+      },
+      {
+        "@type": "ListItem",
+        "position": 11,
+        "url": "https://rainbowskycreations.com/podcast/126-technology-integration-in-schools/",
+        "name": "126. Devices Don't Fix Schools - Intentional Technology Integration Does"
+      },
+      {
+        "@type": "ListItem",
+        "position": 12,
+        "url": "http://theweirdcanadian.ca/episode/a154d2f2/the-boat-money-rebellion-how-two-us-educators-are-using-ai-to-fix-a-broken-system",
+        "name": "The Boat Money Rebellion: How Two US Educators are Using AI to Fix a Broken System"
+      },
+      {
+        "@type": "ListItem",
+        "position": 13,
+        "url": "https://podcasters.spotify.com/pod/show/realentrepreneurs/episodes/Robert---Tech-My-School-e3fdq84",
+        "name": "Robert - Tech My School"
+      },
+      {
+        "@type": "ListItem",
+        "position": 14,
+        "url": "https://snowpal.podbean.com/e/education-at-a-crossroads-what-students-and-educators-must-rethink-in-the-age-of-ai-feat-robby-cobbs/",
+        "name": "Education at a Crossroads: What Students and Educators Must Rethink in the Age of AI (feat. Robby Cobbs)"
+      },
+      {
+        "@type": "ListItem",
+        "position": 15,
+        "url": "https://podcasters.spotify.com/pod/show/branch-speaks/episodes/57--From-I-Never-Wanted-to-Teach-to-Transforming-50-Schools-Kyle-Sumrow--Robby-Cobbs---the-Real-Work-Behind-EdTech-e3ete2s",
+        "name": "#57 | From \"I Never Wanted to Teach\" to Transforming 50+ Schools: Kyle Sumrow, Robby Cobbs, & the Real Work Behind EdTech"
+      },
+      {
+        "@type": "ListItem",
+        "position": 16,
+        "url": "https://podcasters.spotify.com/pod/show/ademola-odewade/episodes/AI-in-business-that-transforms-schools-and-leadership-with-Robby-Cobbs-and-Kyle-Sumrow-e3dmisu",
+        "name": "AI in business that transforms schools and leadership with Robby Cobbs and Kyle Sumrow"
+      },
+      {
+        "@type": "ListItem",
+        "position": 17,
+        "url": "https://podcasters.spotify.com/pod/show/ademola-odewade3/episodes/Leadership--Growth-Mindset-and-AI-Strategy-Building-Systems-That-Scale-Real-Business-Growth-e3dmk9l",
+        "name": "Leadership, Growth Mindset and AI Strategy: Building Systems That Scale Real Business Growth"
+      },
+      {
+        "@type": "ListItem",
+        "position": 18,
+        "url": "https://www.buzzsprout.com/1602529/episodes/18504720",
+        "name": "444. Robert Cobbs and Kyle Sumrow"
+      },
+      {
+        "@type": "ListItem",
+        "position": 19,
+        "url": "https://podcasters.spotify.com/pod/show/michael-vanderpool4/episodes/Tech-My-School--Make-It-Happen-e3dleqo",
+        "name": "Tech My School | Make It Happen"
+      },
+      {
+        "@type": "ListItem",
+        "position": 20,
+        "url": "https://podcasters.spotify.com/pod/show/missionundercoveradio/episodes/Education-reform-and-the-future-of-technology--A-conversation-with-Kyle-Sumrow-and-Robby-Cobbs-e3djrn4",
+        "name": "Education reform and the future of technology- A conversation with Kyle Sumrow and Robby Cobbs"
+      },
+      {
+        "@type": "ListItem",
+        "position": 21,
+        "url": "https://podcasters.spotify.com/pod/show/sarika24/episodes/TechMySchool-Org-How-two-Humanitarian-Entrepreneurs-are-using-Tech-to-Build-Bridges-to-Equality-in-Education-and-Transforming-Lives_with-Robby-Cobbs-and-Kyle-Sumrow-e3cj7v1",
+        "name": "TechMySchool.Org: How two Humanitarian Entrepreneurs are using Tech to Build Bridges to Equality in Education and Transforming Lives_with Robby Cobbs and Kyle Sumrow"
+      },
+      {
+        "@type": "ListItem",
+        "position": 22,
+        "url": "https://www.youtube.com/watch?v=nhXUCB5vcIU",
+        "name": "Meet Tech My School with Robert Cobbs"
+      },
+      {
+        "@type": "ListItem",
+        "position": 23,
+        "url": "https://www.buzzsprout.com/2395968/episodes/18153458",
+        "name": "How AI Is Transforming School Technology Planning ft. Robbie Cobbs | My EdTech Life Ep.342"
+      },
+      {
+        "@type": "ListItem",
+        "position": 24,
+        "url": "https://www.buzzsprout.com/1889885/episodes/16720235",
+        "name": "#129: La visión y el compromiso educativo de Robbie Cobbs"
+      },
+      {
+        "@type": "ListItem",
+        "position": 25,
+        "url": "https://www.buzzsprout.com/2395968/episodes/16634669",
+        "name": "Episode 312: I Used My Boat Money to Start Tech My School with Robby Cobbs"
+      },
+      {
+        "@type": "ListItem",
+        "position": 26,
+        "url": "https://www.buzzsprout.com/2347593/episodes/15580711",
+        "name": "How to Create Multiple Revenue Streams for Your Nonprofit with Robby Cobbs"
+      },
+      {
+        "@type": "ListItem",
+        "position": 27,
+        "url": "https://assessthat.podbean.com/e/allowed-an-opinion-robert-cobbs-what-are-you-assessing/",
+        "name": "Allowed an Opinion? | Robert Cobbs | What Are You Assessing?"
+      }
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://www.techmyschool.org/es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Pódcasts",
+      "item": "https://www.techmyschool.org/es/podcasts.html"
+    }
+  ]
+}
+</script>
+<script src="/assets/analytics.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+<header id="header">
+  <nav class="nav">
+
+    <a href="index.html" class="logo"><span class="white-bg"><img src="/assets/logo.png" alt="Tech My School"></span></a>
+    <ul class="nav-links" id="navLinks">
+      <li class="has-menu">
+        <a href="../about.html">Nosotros<span class="caret">▾</span></a>
+        <div class="mega">
+          <a href="../about.html#story"><strong>Nuestra historia</strong><span>Fundado por educadores, hecho para Puerto Rico</span></a>
+          <a href="../about.html#mission"><strong>Misión y valores</strong><span>Por qué lo hacemos — los valores PARROT</span></a>
+          <a href="../about.html#schools"><strong>Escuelas servidas</strong><span>Más de 50 en la isla y el mundo</span></a>
+          <a href="../team.html"><strong>Nuestro equipo</strong><span>Junta, liderazgo y flock leaders</span></a>
+          <a href="podcasts.html"><strong>Pódcasts</strong><span>Conversaciones con Robby Cobbs</span></a>
+          <a href="../about.html#faqs"><strong>Preguntas frecuentes</strong><span>Preguntas comunes, contestadas</span></a>
+        </div>
+      </li>
+      <li class="has-menu">
+        <a href="../services.html">Servicios<span class="caret">▾</span></a>
+        <div class="mega">
+          <a href="../services.html#itp"><strong>Planes tecnológicos</strong><span>Nuestro producto estrella — cientos de planes, creados con Tech Plan Genie</span></a>
+          <a href="../services.html#products"><strong>¡Tech Bros!</strong><span>Aliados estratégicos de incógnito para líderes de tecnología</span></a>
+          <a href="https://connect.techmyschool.org" target="_blank" rel="noopener"><strong>Cursos en línea</strong><span>Cursos de EdTech gratuitos y pagos en LearnWorlds</span></a>
+          <a href="../services.html#products"><strong>Software con descuento</strong><span>Grandes descuentos que van directo a las escuelas</span></a>
+          <a href="conference.html"><strong>Conferencia de Educadores de Primavera</strong><span>El evento de EdTech más grande de Puerto Rico</span></a>
+          <a href="stem-lab.html"><strong>Mobile STEM Lab</strong><span>Clases prácticas — vamos hasta ti</span></a>
+        </div>
+      </li>
+      <li><a href="conference.html">Conferencia</a></li>
+      <li class="has-menu">
+        <a href="../resources.html">Recursos<span class="caret">▾</span></a>
+        <div class="mega">
+          <a href="../resources.html#guides"><strong>Guías para padres</strong><span>Guías digitales gratuitas para familias de Puerto Rico</span></a>
+          <a href="https://connect.techmyschool.org" target="_blank" rel="noopener"><strong>Acceso para maestros y cursos</strong><span>Tu plataforma de aprendizaje en LearnWorlds</span></a>
+          <a href="../resources.html#grants"><strong>Subvenciones</strong><span>Audífonos para el salón — PR y EE. UU.</span></a>
+          <a href="../resources.html#esports"><strong>Liga de esports</strong><span>8 escuelas, todos los viernes a las 3:00 p. m.</span></a>
+        </div>
+      </li>
+      <li><a href="contact.html">Contacto</a></li>
+      <li><a class="lang-switch" href="../podcasts.html" aria-label="Ver esta página en inglés">ES <span style="opacity:.55">/ EN</span></a></li>
+      <li><a href="donate.html" class="btn btn-teal">Donar</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-controls="navLinks" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<div class="page-hero">
+  <div class="bg"></div>
+  <div class="scrim"></div>
+  <div class="wrap">
+    <div class="eyebrow" style="color:#8ce8ac">Pódcasts</div>
+    <h1>Conversaciones con Robby Cobbs</h1>
+    <p>Robby Cobbs, CEO y fundador de Tech My School y creador de Tech Plan Genie, habla de tecnología educativa, Tech My School y Tech Plan Genie.</p>
+  </div>
+</div>
+
+<main id="main">
+<section class="heard-on" aria-labelledby="heardOnLabel">
+  <div class="wrap">
+    <p class="heard-label" id="heardOnLabel">Escúchalo en</p>
+    <div class="heard-logos">
+      <a href="#show-edtech-avenue-an-educational-technology-podcast" aria-label="Ir a los episodios de Edtech Avenue: An Educational Technology Podcast"><img src="/assets/podcasts/edtech-avenue.webp" alt="Logo del pódcast Edtech Avenue: An Educational Technology Podcast" width="72" height="72" loading="lazy"></a><a href="#show-small-gutsy-nonprofit-stories-with-heart" aria-label="Ir a los episodios de Small &amp; Gutsy: Nonprofit Stories with Heart"><img src="/assets/podcasts/small-and-gutsy.webp" alt="Logo del pódcast Small &amp; Gutsy: Nonprofit Stories with Heart" width="72" height="72" loading="lazy"></a><a href="#show-chats-with-drew" aria-label="Ir a los episodios de Chats with Drew"><img src="/assets/podcasts/chats-with-drew.webp" alt="Logo del pódcast Chats with Drew" width="72" height="72" loading="lazy"></a><a href="#show-international-teacher-podcast" aria-label="Ir a los episodios de International Teacher Podcast"><img src="/assets/podcasts/international-teacher-podcast.webp" alt="Logo del pódcast International Teacher Podcast" width="72" height="72" loading="lazy"></a><a href="#show-positive-philter-podcast" aria-label="Ir a los episodios de Positive Philter Podcast"><img src="/assets/podcasts/positive-philter.webp" alt="Logo del pódcast Positive Philter Podcast" width="72" height="72" loading="lazy"></a><a href="#show-thriveinedu-by-dr-rachelle-dene-poth" aria-label="Ir a los episodios de THRIVEinEDU by Dr. Rachelle Dené Poth"><img src="/assets/podcasts/thriveinedu.webp" alt="Logo del pódcast THRIVEinEDU by Dr. Rachelle Dené Poth" width="72" height="72" loading="lazy"></a><a href="#show-the-innovator-s-mindset-podcast" aria-label="Ir a los episodios de The Innovator&#x27;s Mindset Podcast"><img src="/assets/podcasts/innovators-mindset.webp" alt="Logo del pódcast The Innovator&#x27;s Mindset Podcast" width="72" height="72" loading="lazy"></a><a href="#show-homeschool-yo-kids" aria-label="Ir a los episodios de Homeschool Yo Kids"><img src="/assets/podcasts/homeschool-yo-kids.webp" alt="Logo del pódcast Homeschool Yo Kids" width="72" height="72" loading="lazy"></a><a href="#show-tech-can-t-save-us-literal-humans" aria-label="Ir a los episodios de Tech Can&#x27;t Save Us (Literal Humans)"><img src="/assets/podcasts/tech-cant-save-us.webp" alt="Logo del pódcast Tech Can&#x27;t Save Us (Literal Humans)" width="72" height="72" loading="lazy"></a><a href="#show-the-business-game" aria-label="Ir a los episodios de The Business Game"><img src="/assets/podcasts/business-game.webp" alt="Logo del pódcast The Business Game" width="72" height="72" loading="lazy"></a><a href="#show-rainbow-skies-for-teachers-rainbow-sky-creations" aria-label="Ir a los episodios de Rainbow Skies for Teachers (Rainbow Sky Creations)"><img src="/assets/podcasts/rainbow-skies.webp" alt="Logo del pódcast Rainbow Skies for Teachers (Rainbow Sky Creations)" width="72" height="72" loading="lazy"></a><a href="#show-the-weird-canadian" aria-label="Ir a los episodios de The Weird Canadian"><img src="/assets/podcasts/weird-canadian.webp" alt="Logo del pódcast The Weird Canadian" width="72" height="72" loading="lazy"></a><a href="#show-real-entrepreneurs" aria-label="Ir a los episodios de Real Entrepreneurs"><img src="/assets/podcasts/real-entrepreneurs.webp" alt="Logo del pódcast Real Entrepreneurs" width="72" height="72" loading="lazy"></a><a href="#show-snowpal-software-development-finance-and-ai" aria-label="Ir a los episodios de Snowpal: Software Development, Finance and AI"><img src="/assets/podcasts/snowpal.webp" alt="Logo del pódcast Snowpal: Software Development, Finance and AI" width="72" height="72" loading="lazy"></a><a href="#show-unmasking-with-male-educators-taking-off-the-mask" aria-label="Ir a los episodios de unMASKing with Male Educators (Taking Off The Mask)"><img src="/assets/podcasts/unmasking-male-educators.webp" alt="Logo del pódcast unMASKing with Male Educators (Taking Off The Mask)" width="72" height="72" loading="lazy"></a><a href="#show-king-dems-podcast" aria-label="Ir a los episodios de King Dems Podcast"><img src="/assets/podcasts/king-dems-podcast.webp" alt="Logo del pódcast King Dems Podcast" width="72" height="72" loading="lazy"></a><a href="#show-diary-of-a-cfo" aria-label="Ir a los episodios de Diary of a CFO"><img src="/assets/podcasts/diary-of-a-cfo.webp" alt="Logo del pódcast Diary of a CFO" width="72" height="72" loading="lazy"></a><a href="#show-the-bid-picture-with-bidemi-ologunde" aria-label="Ir a los episodios de The Bid Picture with Bidemi Ologunde"><img src="/assets/podcasts/bid-picture.webp" alt="Logo del pódcast The Bid Picture with Bidemi Ologunde" width="72" height="72" loading="lazy"></a><a href="#show-make-it-happen" aria-label="Ir a los episodios de Make It Happen"><img src="/assets/podcasts/make-it-happen.webp" alt="Logo del pódcast Make It Happen" width="72" height="72" loading="lazy"></a><a href="#show-mission-undercover" aria-label="Ir a los episodios de Mission Undercover"><img src="/assets/podcasts/mission-undercover.webp" alt="Logo del pódcast Mission Undercover" width="72" height="72" loading="lazy"></a><a href="#show-dopamine-dialogues-sarika-richard" aria-label="Ir a los episodios de Dopamine Dialogues: Sarika Richard"><img src="/assets/podcasts/dopamine-dialogues.webp" alt="Logo del pódcast Dopamine Dialogues: Sarika Richard" width="72" height="72" loading="lazy"></a><a href="#show-la-ruta-emprendedora-youtube-podcast" aria-label="Ir a los episodios de La Ruta Emprendedora (YouTube podcast)"><img src="/assets/podcasts/la-ruta-emprendedora.webp" alt="Logo del pódcast La Ruta Emprendedora (YouTube podcast)" width="72" height="72" loading="lazy"></a><a href="#show-my-edtech-life" aria-label="Ir a los episodios de My EdTech Life"><img src="/assets/podcasts/my-edtech-life.webp" alt="Logo del pódcast My EdTech Life" width="72" height="72" loading="lazy"></a><a href="#show-la-trinchera-con-christian-sobrino" aria-label="Ir a los episodios de La Trinchera con Christian Sobrino"><img src="/assets/podcasts/la-trinchera.webp" alt="Logo del pódcast La Trinchera con Christian Sobrino" width="72" height="72" loading="lazy"></a><a href="#show-skip-the-lines-podcast-with-jonathan-mitchell" aria-label="Ir a los episodios de Skip the Lines Podcast, with Jonathan Mitchell"><img src="/assets/podcasts/skip-the-lines.webp" alt="Logo del pódcast Skip the Lines Podcast, with Jonathan Mitchell" width="72" height="72" loading="lazy"></a><a href="#show-assess-that-with-tom-nat-tom-schimmer-podcast" aria-label="Ir a los episodios de Assess THAT with Tom &amp; Nat! (Tom Schimmer Podcast)"><img src="/assets/podcasts/assess-that.webp" alt="Logo del pódcast Assess THAT with Tom &amp; Nat! (Tom Schimmer Podcast)" width="72" height="72" loading="lazy"></a>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Pódcasts</div>
+      <h2>Cada aparición publicada como invitado.</h2>
+      <div class="intro-copy">
+        <p>Robby Cobbs es el CEO y fundador de Tech My School y el creador de Tech Plan Genie. En estos programas habla de tecnología educativa, del trabajo de Tech My School en Puerto Rico y más allá, y de Tech Plan Genie.</p>
+        <p>Los títulos de los episodios aparecen exactamente como cada programa los publicó. Usa los filtros para ver conversaciones sobre Tech My School, Tech Plan Genie o ambos.</p>
+      </div>
+    </div>
+    <div class="filter-bar" role="group" aria-label="Filtrar conversaciones por tema">
+        <button type="button" data-filter="all" aria-pressed="true">Todos</button>
+        <button type="button" data-filter="tms" aria-pressed="false">Tech My School</button>
+        <button type="button" data-filter="tpg" aria-pressed="false">Tech Plan Genie</button>
+        <button type="button" data-filter="both" aria-pressed="false">Ambos</button>
+    </div>
+    <p class="result-count" id="resultCount" data-template="{n} conversaciones" aria-live="polite">27 conversaciones</p>
+    <div class="pod-grid" id="podGrid">
+      <article class="pod-card reveal" id="show-edtech-avenue-an-educational-technology-podcast" data-topic="both" data-show="edtech-avenue-an-educational-technology-podcast">
+        <img src="/assets/podcasts/edtech-avenue.webp" alt="Logo del pódcast Edtech Avenue: An Educational Technology Podcast" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School y Tech Plan Genie</span></div>
+          <h3>Edtech Avenue: An Educational Technology Podcast</h3>
+          <p class="pod-title">Edtech Avenue S1 E2 Tech My School and more with Robert Cobbs: An Educational Technology Podcast</p>
+          <p class="pod-meta"><time datetime="2026-12-31">31 de diciembre de 2026</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Sean Whelan</p>
+          <p class="pod-desc">Robby comparte su trayectoria en la educación, incluido su tiempo como director de tecnología, el trabajo que se realiza en Puerto Rico y cómo nació Tech My School. Se habla de Tech Plan Genie como un recurso para planificar y administrar la tecnología de un distrito y conservar el conocimiento institucional, y se menciona su libro Tech Centered, Learning Driven.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/edtech-avenue-s1-e2-tech-my-school-and-more-with/id6832339265?i=1000810226954" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: Edtech Avenue S1 E2 Tech My School and more with Robert Cobbs: An Educational Technology Podcast">Apple</a><a class="listen-btn listen-spotify" href="https://open.spotify.com/show/51dKDHduM38eOi1LjuFEi2" target="_blank" rel="noopener" aria-label="Escuchar en Spotify: Edtech Avenue S1 E2 Tech My School and more with Robert Cobbs: An Educational Technology Podcast">Spotify</a><a class="listen-btn listen-youtube" href="https://www.youtube.com/watch?v=lZA9uWJSMRU" target="_blank" rel="noopener" aria-label="Ver en YouTube: Edtech Avenue S1 E2 Tech My School and more with Robert Cobbs: An Educational Technology Podcast">YouTube</a><a class="listen-btn listen-episode" href="https://718bef5c-ebf6-4cab-8f1d-4ffb8a39c17d.libsyn.com/edtech-avenue-s1-e2-tech-my-school-and-more-with-robert-cobbs-an-educational-technology-podcast" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: Edtech Avenue S1 E2 Tech My School and more with Robert Cobbs: An Educational Technology Podcast">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-small-gutsy-nonprofit-stories-with-heart" data-topic="both" data-show="small-gutsy-nonprofit-stories-with-heart">
+        <img src="/assets/podcasts/small-and-gutsy.webp" alt="Logo del pódcast Small &amp; Gutsy: Nonprofit Stories with Heart" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School y Tech Plan Genie</span></div>
+          <h3>Small &amp; Gutsy: Nonprofit Stories with Heart</h3>
+          <p class="pod-title">Small &amp; Gutsy Features Tech My School, the Foundation for Our Children&#x27;s Future</p>
+          <p class="pod-meta"><time datetime="2026-12-24">24 de diciembre de 2026</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Dr. Laura Scherck Wittcoff</p>
+          <p class="pod-desc">Robby cuenta cómo se mudó a Puerto Rico para escribir un libro y comprar un bote de pesca, descubrió que la escuela de sus hijos no tenía biblioteca ni herramientas digitales, y destinó ese dinero a los salones. La conversación cubre cómo se usa de verdad un plan tecnológico en lugar de archivarlo, por qué los servicios gratuitos hicieron que las escuelas se involucraran menos en vez de más, y cómo el proceso de planificación que construyó se convirtió en software.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/small-gutsy-features-tech-my-school-the-foundation/id1548212585?i=1000809260205" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: Small &amp; Gutsy Features Tech My School, the Foundation for Our Children&#x27;s Future">Apple</a><a class="listen-btn listen-youtube" href="https://www.youtube.com/watch?v=JDzyEiTp9Io" target="_blank" rel="noopener" aria-label="Ver en YouTube: Small &amp; Gutsy Features Tech My School, the Foundation for Our Children&#x27;s Future">YouTube</a><a class="listen-btn listen-episode" href="https://theintrinsicgroup.libsyn.com/small-gutsy-features-tech-my-school-the-foundation-for-our-childrens-future" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: Small &amp; Gutsy Features Tech My School, the Foundation for Our Children&#x27;s Future">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-chats-with-drew" data-topic="tms" data-show="chats-with-drew">
+        <img src="/assets/podcasts/chats-with-drew.webp" alt="Logo del pódcast Chats with Drew" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School</span></div>
+          <h3>Chats with Drew</h3>
+          <p class="pod-title">Ep88 Transforming Education through Tech!- Chats with Robbie &amp; Kyle</p>
+          <p class="pod-meta"><time datetime="2026-05-27">27 de mayo de 2026</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Drew</p>
+          <p class="pod-desc">Robby comparte su trayectoria desde el trabajo como educador en varios países hasta la creación de Tech My School para mejorar los recursos educativos en Puerto Rico, que ha crecido hasta apoyar a más de 50 escuelas. Habla de amistad, resiliencia, colaboración y de empoderar a maestros y estudiantes mediante la tecnología y el desarrollo profesional.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/ep88-transforming-education-through-tech-chats-with/id1716055097?i=1000769850812" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: Ep88 Transforming Education through Tech!- Chats with Robbie &amp; Kyle">Apple</a><a class="listen-btn listen-spotify" href="https://podcasters.spotify.com/pod/show/chatswithdrew/episodes/Ep88-Transforming-Education-through-Tech---Chats-with-Robbie--Kyle-e3jq50q" target="_blank" rel="noopener" aria-label="Escuchar en Spotify: Ep88 Transforming Education through Tech!- Chats with Robbie &amp; Kyle">Spotify</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-international-teacher-podcast" data-topic="both" data-show="international-teacher-podcast">
+        <img src="/assets/podcasts/international-teacher-podcast.webp" alt="Logo del pódcast International Teacher Podcast" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School y Tech Plan Genie</span></div>
+          <h3>International Teacher Podcast</h3>
+          <p class="pod-title">Tech MY School - Changing Schools in Puerto Rico and the Rest of our World (Ep. 145)</p>
+          <p class="pod-meta"><time datetime="2026-05-02">2 de mayo de 2026</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Greg</p>
+          <p class="pod-desc">Robby habla de pasar de la enseñanza en el salón al liderazgo en tecnología educativa en escuelas internacionales, y de cómo un año sabático en Puerto Rico se convirtió en la fundación de Tech My School. También conversa sobre Tech Plan Genie, una herramienta diseñada para ayudar a las escuelas con la planificación tecnológica.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/tech-my-school-changing-schools-in-puerto-rico-and/id1561461759?i=1000765779202" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: Tech MY School - Changing Schools in Puerto Rico and the Rest of our World (Ep. 145)">Apple</a><a class="listen-btn listen-youtube" href="https://www.youtube.com/watch?v=3oeQAoNsdU4" target="_blank" rel="noopener" aria-label="Ver en YouTube: Tech MY School - Changing Schools in Puerto Rico and the Rest of our World (Ep. 145)">YouTube</a><a class="listen-btn listen-episode" href="https://podcasters.spotify.com/pod/show/itpexpat/episodes/Tech-MY-School---Changing-Schools-in-Puerto-Rico-and-the-Rest-of-our-World-e3g9ef4" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: Tech MY School - Changing Schools in Puerto Rico and the Rest of our World (Ep. 145)">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-positive-philter-podcast" data-topic="tms" data-show="positive-philter-podcast">
+        <img src="/assets/podcasts/positive-philter.webp" alt="Logo del pódcast Positive Philter Podcast" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School</span></div>
+          <h3>Positive Philter Podcast</h3>
+          <p class="pod-title">Bridging the Digital Divide: Empowering Students Through Technology (featuring Robert Cobbs and Kyle Sumrow)</p>
+          <p class="pod-meta"><time datetime="2026-04-10">10 de abril de 2026</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Philip Wilkerson</p>
+          <p class="pod-desc">Robby habla de cómo el acceso a computadoras portátiles y a tecnología confiable —cosas que muchos dan por sentadas— puede afectar de forma significativa los resultados educativos y las oportunidades futuras, y de cómo la educación apoyada en tecnología puede ser una puerta a la movilidad social y a un futuro más equitativo.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/bridging-the-digital-divide-empowering-students/id1223813013?i=1000760727767" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: Bridging the Digital Divide: Empowering Students Through Technology (featuring Robert Cobbs and Kyle Sumrow)">Apple</a><a class="listen-btn listen-youtube" href="https://www.youtube.com/watch?v=T1gh3Rr6IQs" target="_blank" rel="noopener" aria-label="Ver en YouTube: Bridging the Digital Divide: Empowering Students Through Technology (featuring Robert Cobbs and Kyle Sumrow)">YouTube</a><a class="listen-btn listen-episode" href="https://positivephilter.libsyn.com/bridging-the-digital-divide-empowering-students-through-technology-featuring-robert-cobbs-and-kyle-sumrow" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: Bridging the Digital Divide: Empowering Students Through Technology (featuring Robert Cobbs and Kyle Sumrow)">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-thriveinedu-by-dr-rachelle-dene-poth" data-topic="both" data-show="thriveinedu-by-dr-rachelle-dene-poth">
+        <img src="/assets/podcasts/thriveinedu.webp" alt="Logo del pódcast THRIVEinEDU by Dr. Rachelle Dené Poth" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School y Tech Plan Genie</span></div>
+          <h3>THRIVEinEDU by Dr. Rachelle Dené Poth</h3>
+          <p class="pod-title">ThriveinEDU Live with guest Robert Cobbs, CEO and Founder of Tech My School</p>
+          <p class="pod-meta"><time datetime="2026-04-10">10 de abril de 2026</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Dr. Rachelle Dené Poth</p>
+          <p class="pod-desc">Una conversación de ThriveinEDU Live con Robby, CEO y fundador de Tech My School. Las notas del episodio describen su trabajo apoyando a líderes escolares en Puerto Rico, Estados Unidos y comunidades internacionales, y Tech Plan Genie, su software de planificación tecnológica y estratégica para la educación.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/thriveinedu-live-with-guest-robert-cobbs-ceo-and/id1534150166?i=1000760703469" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: ThriveinEDU Live with guest Robert Cobbs, CEO and Founder of Tech My School">Apple</a><a class="listen-btn listen-episode" href="https://podcasters.spotify.com/pod/show/rdene915/episodes/ThriveinEDU-Live-with-guest-Robert-Cobbs--CEO-and-Founder-of-Tech-My-School-e3hk80d" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: ThriveinEDU Live with guest Robert Cobbs, CEO and Founder of Tech My School">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-the-innovator-s-mindset-podcast" data-topic="tms" data-show="the-innovator-s-mindset-podcast">
+        <img src="/assets/podcasts/innovators-mindset.webp" alt="Logo del pódcast The Innovator&#x27;s Mindset Podcast" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School</span></div>
+          <h3>The Innovator&#x27;s Mindset Podcast</h3>
+          <p class="pod-title">Robby Cobbs on TechMySchool, Human-Centered EdTech, and the Future of Learning</p>
+          <p class="pod-meta"><time datetime="2026-03-22">22 de marzo de 2026</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> George Couros</p>
+          <p class="pod-desc">Robby conversa con George Couros sobre su trayectoria desde la enseñanza alrededor del mundo hasta fundar Tech My School para escuelas con menos recursos en Puerto Rico, y sobre usos prácticos y centrados en las personas de la tecnología educativa que fortalecen el aprendizaje y empoderan a los maestros. También hablan de su libro y de la conferencia 2026 de Tech My School.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/robby-cobbs-on-techmyschool-human-centered-edtech-and/id1155968930?i=1000756571920" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: Robby Cobbs on TechMySchool, Human-Centered EdTech, and the Future of Learning">Apple</a><a class="listen-btn listen-youtube" href="https://www.youtube.com/watch?v=Mr8Bund7nP8" target="_blank" rel="noopener" aria-label="Ver en YouTube: Robby Cobbs on TechMySchool, Human-Centered EdTech, and the Future of Learning">YouTube</a><a class="listen-btn listen-episode" href="https://georgecouros.podbean.com/e/how-a-traveling-teacher-built-tech-my-school-%e2%80%94-robby-cobbs-edtech-journey/" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: Robby Cobbs on TechMySchool, Human-Centered EdTech, and the Future of Learning">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-homeschool-yo-kids" data-topic="tms" data-show="homeschool-yo-kids">
+        <img src="/assets/podcasts/homeschool-yo-kids.webp" alt="Logo del pódcast Homeschool Yo Kids" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School</span></div>
+          <h3>Homeschool Yo Kids</h3>
+          <p class="pod-title">Why Puerto Rico&#x27;s Schools Shocked This EdTech Expert</p>
+          <p class="pod-meta"><time datetime="2026-03-19">19 de marzo de 2026</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Jae Carter</p>
+          <p class="pod-desc">Robby habla de cómo el sabático tranquilo de un educador internacional en Puerto Rico lo llevó a fundar Tech My School para cerrar la brecha digital, de su carrera docente desde Honolulu y San Diego hasta Kazajistán, Catar y Nigeria, y de los retos que enfrentan las escuelas públicas de Puerto Rico.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/why-puerto-ricos-schools-shocked-this-edtech-expert/id1654391748?i=1000756175857" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: Why Puerto Rico&#x27;s Schools Shocked This EdTech Expert">Apple</a><a class="listen-btn listen-spotify" href="https://open.spotify.com/episode/3c9kl0Zns7evMEyVvcfomA" target="_blank" rel="noopener" aria-label="Escuchar en Spotify: Why Puerto Rico&#x27;s Schools Shocked This EdTech Expert">Spotify</a><a class="listen-btn listen-youtube" href="https://www.youtube.com/watch?v=OH-ja4dHMFk" target="_blank" rel="noopener" aria-label="Ver en YouTube: Why Puerto Rico&#x27;s Schools Shocked This EdTech Expert">YouTube</a><a class="listen-btn listen-episode" href="https://podcasters.spotify.com/pod/show/homeschoolyokids/episodes/Why-Puerto-Ricos-Schools-Shocked-This-EdTech-Expert-e3glh4i" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: Why Puerto Rico&#x27;s Schools Shocked This EdTech Expert">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-tech-can-t-save-us-literal-humans" data-topic="tms" data-show="tech-can-t-save-us-literal-humans">
+        <img src="/assets/podcasts/tech-cant-save-us.webp" alt="Logo del pódcast Tech Can&#x27;t Save Us (Literal Humans)" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School</span></div>
+          <h3>Tech Can&#x27;t Save Us (Literal Humans)</h3>
+          <p class="pod-title">S4 Ep25: Bringing Modern EdTech to Underserved Schools with Robby Cobbs &amp; Kyle Sumrow of Tech My School</p>
+          <p class="pod-meta"><time datetime="2026-03-19">19 de marzo de 2026</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Paul David</p>
+          <p class="pod-desc">Robby habla de la desconexión en la educación actual, donde las escuelas a menudo tienen más tecnología que nunca pero se sienten abrumadas y poco preparadas para usarla, y de cómo Tech My School usa planes tecnológicos individualizados y un enfoque basado en datos para diagnosticar las necesidades de cada escuela.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/bringing-modern-edtech-to-underserved-schools-with/id1552002793?i=1000756161009" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: S4 Ep25: Bringing Modern EdTech to Underserved Schools with Robby Cobbs &amp; Kyle Sumrow of Tech My School">Apple</a><a class="listen-btn listen-youtube" href="https://www.youtube.com/watch?v=H6fzCibosOY" target="_blank" rel="noopener" aria-label="Ver en YouTube: S4 Ep25: Bringing Modern EdTech to Underserved Schools with Robby Cobbs &amp; Kyle Sumrow of Tech My School">YouTube</a><a class="listen-btn listen-episode" href="https://literalhumans.com/podcast/bringing-modern-edtech-to-underserved-schools-with-robby-cobbs-kyle-sumrow-of-tech-my-school/" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: S4 Ep25: Bringing Modern EdTech to Underserved Schools with Robby Cobbs &amp; Kyle Sumrow of Tech My School">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-the-business-game" data-topic="tms" data-show="the-business-game">
+        <img src="/assets/podcasts/business-game.webp" alt="Logo del pódcast The Business Game" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School</span></div>
+          <h3>The Business Game</h3>
+          <p class="pod-title">Nonprofit Founder: THIS Is How You Scale For Good</p>
+          <p class="pod-meta"><time datetime="2026-03-16">16 de marzo de 2026</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> The Business Game (Jaimie Allotta, Lisa De Angelis)</p>
+          <p class="pod-desc">Robby explica la mecánica de fundador detrás de escalar una organización sin fines de lucro: cómo Tech My School pasó de una escuela a decenas, las realidades de la recaudación, por qué las donaciones solas no pueden sostener el crecimiento, y cómo construir ingresos por servicios junto a la misión.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/nonprofit-founder-this-is-how-you-scale-for-good/id1761765379?i=1000755527504" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: Nonprofit Founder: THIS Is How You Scale For Good">Apple</a><a class="listen-btn listen-youtube" href="https://www.youtube.com/watch?v=1l_UZtf9anE" target="_blank" rel="noopener" aria-label="Ver en YouTube: Nonprofit Founder: THIS Is How You Scale For Good">YouTube</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-rainbow-skies-for-teachers-rainbow-sky-creations" data-topic="both" data-show="rainbow-skies-for-teachers-rainbow-sky-creations">
+        <img src="/assets/podcasts/rainbow-skies.webp" alt="Logo del pódcast Rainbow Skies for Teachers (Rainbow Sky Creations)" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School y Tech Plan Genie</span></div>
+          <h3>Rainbow Skies for Teachers (Rainbow Sky Creations)</h3>
+          <p class="pod-title">126. Devices Don&#x27;t Fix Schools - Intentional Technology Integration Does</p>
+          <p class="pod-meta"><time datetime="2026-03-15">15 de marzo de 2026</time></p>
+          <p class="pod-hosts"><span>Anfitriones:</span> Alisha y Ashleigh</p>
+          <p class="pod-desc">Robby comparte su camino desde la enseñanza internacional hasta fundar Tech My School, por qué el acceso a la tecnología por sí solo no basta, cómo la IA puede apoyar a los maestros sin reemplazar la conexión humana, y la importancia de equilibrar las herramientas digitales con el aprendizaje práctico. Tech Plan Genie aparece entre los recursos mencionados.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/126-devices-dont-fix-schools-intentional-technology/id1713486550?i=1000755427229" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: 126. Devices Don&#x27;t Fix Schools - Intentional Technology Integration Does">Apple</a><a class="listen-btn listen-spotify" href="https://open.spotify.com/episode/3il8m9XlccA2THdKjsX1zN" target="_blank" rel="noopener" aria-label="Escuchar en Spotify: 126. Devices Don&#x27;t Fix Schools - Intentional Technology Integration Does">Spotify</a><a class="listen-btn listen-youtube" href="https://www.youtube.com/watch?v=boqoycPLmjs" target="_blank" rel="noopener" aria-label="Ver en YouTube: 126. Devices Don&#x27;t Fix Schools - Intentional Technology Integration Does">YouTube</a><a class="listen-btn listen-episode" href="https://www.buzzsprout.com/2260708/episodes/18745161" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: 126. Devices Don&#x27;t Fix Schools - Intentional Technology Integration Does">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-the-weird-canadian" data-topic="both" data-show="the-weird-canadian">
+        <img src="/assets/podcasts/weird-canadian.webp" alt="Logo del pódcast The Weird Canadian" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School y Tech Plan Genie</span></div>
+          <h3>The Weird Canadian</h3>
+          <p class="pod-title">The Boat Money Rebellion: How Two US Educators are Using AI to Fix a Broken System</p>
+          <p class="pod-meta"><time datetime="2026-02-25">25 de febrero de 2026</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Cody Johnston</p>
+          <p class="pod-desc">Robby habla de usar el dinero del bote para lanzar Tech My School y de construir un ecosistema de aprendizaje con formación docente y su herramienta de planificación impulsada por IA, Tech Plan Genie.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/the-boat-money-rebellion-how-two-us-educators-are/id1805829029?i=1000751539068" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: The Boat Money Rebellion: How Two US Educators are Using AI to Fix a Broken System">Apple</a><a class="listen-btn listen-youtube" href="https://youtu.be/QhENgTs15LE" target="_blank" rel="noopener" aria-label="Ver en YouTube: The Boat Money Rebellion: How Two US Educators are Using AI to Fix a Broken System">YouTube</a><a class="listen-btn listen-episode" href="http://theweirdcanadian.ca/episode/a154d2f2/the-boat-money-rebellion-how-two-us-educators-are-using-ai-to-fix-a-broken-system" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: The Boat Money Rebellion: How Two US Educators are Using AI to Fix a Broken System">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-real-entrepreneurs" data-topic="tms" data-show="real-entrepreneurs">
+        <img src="/assets/podcasts/real-entrepreneurs.webp" alt="Logo del pódcast Real Entrepreneurs" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School</span></div>
+          <h3>Real Entrepreneurs</h3>
+          <p class="pod-title">Robert - Tech My School</p>
+          <p class="pod-meta"><time datetime="2026-02-21">21 de febrero de 2026</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Real Entrepreneurs Magazine &amp; Podcast</p>
+          <p class="pod-desc">Robby comparte su trayectoria desde ser el niño más pobre de la escuela hasta crear una organización sin fines de lucro que atiende retos educativos en escuelas con pocos fondos, en especial en Puerto Rico, habla de soluciones de tecnología e IA, y ofrece consejos para quienes aspiran a emprender.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/robert-tech-my-school/id1654656785?i=1000750820691" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: Robert - Tech My School">Apple</a><a class="listen-btn listen-spotify" href="https://open.spotify.com/episode/06dTqjAGeUcGSQLlUX2Ni8" target="_blank" rel="noopener" aria-label="Escuchar en Spotify: Robert - Tech My School">Spotify</a><a class="listen-btn listen-episode" href="https://podcasters.spotify.com/pod/show/realentrepreneurs/episodes/Robert---Tech-My-School-e3fdq84" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: Robert - Tech My School">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-snowpal-software-development-finance-and-ai" data-topic="both" data-show="snowpal-software-development-finance-and-ai">
+        <img src="/assets/podcasts/snowpal.webp" alt="Logo del pódcast Snowpal: Software Development, Finance and AI" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School y Tech Plan Genie</span></div>
+          <h3>Snowpal: Software Development, Finance and AI</h3>
+          <p class="pod-title">Education at a Crossroads: What Students and Educators Must Rethink in the Age of AI (feat. Robby Cobbs)</p>
+          <p class="pod-meta"><time datetime="2026-02-17">17 de febrero de 2026</time></p>
+          <p class="pod-hosts"><span>Anfitriones:</span> Krish Palaniappan y Varun Palaniappan</p>
+          <p class="pod-desc">Robby habla del papel transformador de la IA en la educación, de los retos de los sistemas educativos actuales y de la importancia de las destrezas blandas, junto con la educación universitaria, la guía de los padres y las perspectivas culturales sobre el aprendizaje.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/education-at-a-crossroads-what-students-and/id1508072889?i=1000750218015" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: Education at a Crossroads: What Students and Educators Must Rethink in the Age of AI (feat. Robby Cobbs)">Apple</a><a class="listen-btn listen-episode" href="https://snowpal.podbean.com/e/education-at-a-crossroads-what-students-and-educators-must-rethink-in-the-age-of-ai-feat-robby-cobbs/" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: Education at a Crossroads: What Students and Educators Must Rethink in the Age of AI (feat. Robby Cobbs)">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-unmasking-with-male-educators-taking-off-the-mask" data-topic="tms" data-show="unmasking-with-male-educators-taking-off-the-mask">
+        <img src="/assets/podcasts/unmasking-male-educators.webp" alt="Logo del pódcast unMASKing with Male Educators (Taking Off The Mask)" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School</span></div>
+          <h3>unMASKing with Male Educators (Taking Off The Mask)</h3>
+          <p class="pod-title">#57 | From &quot;I Never Wanted to Teach&quot; to Transforming 50+ Schools: Kyle Sumrow, Robby Cobbs, &amp; the Real Work Behind EdTech</p>
+          <p class="pod-meta"><time datetime="2026-02-11">11 de febrero de 2026</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Ashanti Branch</p>
+          <p class="pod-desc">Robby explica el atajo de la enseñanza internacional, las máscaras que se usan en el liderazgo y cómo la frustración se convirtió en un sistema que ayuda a las escuelas a construir planes tecnológicos reales. Los temas incluyen dignidad frente a respeto, equidad frente a igualdad, y cómo nació Tech My School en Puerto Rico.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/57-from-i-never-wanted-to-teach-to-transforming-50/id1518606124?i=1000749160166" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: #57 | From &quot;I Never Wanted to Teach&quot; to Transforming 50+ Schools: Kyle Sumrow, Robby Cobbs, &amp; the Real Work Behind EdTech">Apple</a><a class="listen-btn listen-youtube" href="https://www.youtube.com/watch?v=uyyp1jKexW8" target="_blank" rel="noopener" aria-label="Ver en YouTube: #57 | From &quot;I Never Wanted to Teach&quot; to Transforming 50+ Schools: Kyle Sumrow, Robby Cobbs, &amp; the Real Work Behind EdTech">YouTube</a><a class="listen-btn listen-episode" href="https://podcasters.spotify.com/pod/show/branch-speaks/episodes/57--From-I-Never-Wanted-to-Teach-to-Transforming-50-Schools-Kyle-Sumrow--Robby-Cobbs---the-Real-Work-Behind-EdTech-e3ete2s" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: #57 | From &quot;I Never Wanted to Teach&quot; to Transforming 50+ Schools: Kyle Sumrow, Robby Cobbs, &amp; the Real Work Behind EdTech">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-king-dems-podcast" data-topic="tms" data-show="king-dems-podcast">
+        <img src="/assets/podcasts/king-dems-podcast.webp" alt="Logo del pódcast King Dems Podcast" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School</span></div>
+          <h3>King Dems Podcast</h3>
+          <p class="pod-title">AI in business that transforms schools and leadership with Robby Cobbs and Kyle Sumrow</p>
+          <p class="pod-meta"><time datetime="2026-01-15">15 de enero de 2026</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Ademola Odewade</p>
+          <p class="pod-desc">Robby habla de cómo el liderazgo, la mentalidad y la IA se relacionan con el crecimiento, por qué la IA debe servir a los resultados de aprendizaje en lugar de reemplazar el juicio humano, y por qué la tecnología sin claridad genera ruido.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/ai-in-business-that-transforms-schools-and-leadership/id1717328584?i=1000745286422" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: AI in business that transforms schools and leadership with Robby Cobbs and Kyle Sumrow">Apple</a><a class="listen-btn listen-youtube" href="https://youtu.be/g-vtcFEDYWc" target="_blank" rel="noopener" aria-label="Ver en YouTube: AI in business that transforms schools and leadership with Robby Cobbs and Kyle Sumrow">YouTube</a><a class="listen-btn listen-episode" href="https://podcasters.spotify.com/pod/show/ademola-odewade/episodes/AI-in-business-that-transforms-schools-and-leadership-with-Robby-Cobbs-and-Kyle-Sumrow-e3dmisu" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: AI in business that transforms schools and leadership with Robby Cobbs and Kyle Sumrow">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-diary-of-a-cfo" data-topic="tms" data-show="diary-of-a-cfo">
+        <img src="/assets/podcasts/diary-of-a-cfo.webp" alt="Logo del pódcast Diary of a CFO" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School</span></div>
+          <h3>Diary of a CFO</h3>
+          <p class="pod-title">Leadership, Growth Mindset and AI Strategy: Building Systems That Scale Real Business Growth</p>
+          <p class="pod-meta"><time datetime="2026-01-15">15 de enero de 2026</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Ademola Odewade</p>
+          <p class="pod-desc">Una conversación sobre mentalidad de crecimiento, liderazgo resiliente e IA en los negocios, incluido por qué los fundadores fallan cuando la cultura no está alineada y por qué las herramientas sin claridad generan ruido. Las notas del episodio nombran a Robby Cobbs.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/leadership-growth-mindset-and-ai-strategy-building/id1820947348?i=1000745288827" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: Leadership, Growth Mindset and AI Strategy: Building Systems That Scale Real Business Growth">Apple</a><a class="listen-btn listen-episode" href="https://podcasters.spotify.com/pod/show/ademola-odewade3/episodes/Leadership--Growth-Mindset-and-AI-Strategy-Building-Systems-That-Scale-Real-Business-Growth-e3dmk9l" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: Leadership, Growth Mindset and AI Strategy: Building Systems That Scale Real Business Growth">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-the-bid-picture-with-bidemi-ologunde" data-topic="both" data-show="the-bid-picture-with-bidemi-ologunde">
+        <img src="/assets/podcasts/bid-picture.webp" alt="Logo del pódcast The Bid Picture with Bidemi Ologunde" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School y Tech Plan Genie</span></div>
+          <h3>The Bid Picture with Bidemi Ologunde</h3>
+          <p class="pod-title">444. Robert Cobbs and Kyle Sumrow</p>
+          <p class="pod-meta"><time datetime="2026-01-15">15 de enero de 2026</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Bidemi Ologunde</p>
+          <p class="pod-desc">Robby habla de cómo ayudar a las escuelas a adoptar IA y EdTech sin profundizar la distracción, la dependencia o la inequidad, y de cómo se ve una relación sana con la tecnología para maestros y estudiantes. Comparte lecciones detrás de Tech Plan Genie y Relief Roster.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/444-robert-cobbs-and-kyle-sumrow/id1548396104?i=1000745261512" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: 444. Robert Cobbs and Kyle Sumrow">Apple</a><a class="listen-btn listen-youtube" href="https://www.youtube.com/watch?v=_ZUZaibCfks" target="_blank" rel="noopener" aria-label="Ver en YouTube: 444. Robert Cobbs and Kyle Sumrow">YouTube</a><a class="listen-btn listen-episode" href="https://www.buzzsprout.com/1602529/episodes/18504720" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: 444. Robert Cobbs and Kyle Sumrow">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-make-it-happen" data-topic="tms" data-show="make-it-happen">
+        <img src="/assets/podcasts/make-it-happen.webp" alt="Logo del pódcast Make It Happen" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School</span></div>
+          <h3>Make It Happen</h3>
+          <p class="pod-title">Tech My School | Make It Happen</p>
+          <p class="pod-meta"><time datetime="2026-01-14">14 de enero de 2026</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Michael Vanderpool</p>
+          <p class="pod-desc">Una conversación con Tech My School sobre lo que realmente hace que la tecnología funcione en las escuelas, con foco en la alineación, la mentalidad y la gestión del cambio, el costo oculto de la tecnología gratuita, y por qué el compromiso, la apropiación y la colaboración importan más que las soluciones llamativas.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/tech-my-school-make-it-happen/id1800061170?i=1000745182204" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: Tech My School | Make It Happen">Apple</a><a class="listen-btn listen-episode" href="https://podcasters.spotify.com/pod/show/michael-vanderpool4/episodes/Tech-My-School--Make-It-Happen-e3dleqo" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: Tech My School | Make It Happen">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-mission-undercover" data-topic="tms" data-show="mission-undercover">
+        <img src="/assets/podcasts/mission-undercover.webp" alt="Logo del pódcast Mission Undercover" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School</span></div>
+          <h3>Mission Undercover</h3>
+          <p class="pod-title">Education reform and the future of technology- A conversation with Kyle Sumrow and Robby Cobbs</p>
+          <p class="pod-meta"><time datetime="2026-01-13">13 de enero de 2026</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Zaidaan Nawaz</p>
+          <p class="pod-desc">Robby habla de los matices de transformar el sistema educativo y de las oportunidades y retos que la tecnología plantea en los entornos educativos.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/education-reform-and-the-future-of/id1570745191?i=1000745032204" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: Education reform and the future of technology- A conversation with Kyle Sumrow and Robby Cobbs">Apple</a><a class="listen-btn listen-youtube" href="https://www.youtube.com/watch?v=qv1e_tkmCgk" target="_blank" rel="noopener" aria-label="Ver en YouTube: Education reform and the future of technology- A conversation with Kyle Sumrow and Robby Cobbs">YouTube</a><a class="listen-btn listen-episode" href="https://podcasters.spotify.com/pod/show/missionundercoveradio/episodes/Education-reform-and-the-future-of-technology--A-conversation-with-Kyle-Sumrow-and-Robby-Cobbs-e3djrn4" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: Education reform and the future of technology- A conversation with Kyle Sumrow and Robby Cobbs">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-dopamine-dialogues-sarika-richard" data-topic="tms" data-show="dopamine-dialogues-sarika-richard">
+        <img src="/assets/podcasts/dopamine-dialogues.webp" alt="Logo del pódcast Dopamine Dialogues: Sarika Richard" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School</span></div>
+          <h3>Dopamine Dialogues: Sarika Richard</h3>
+          <p class="pod-title">TechMySchool.Org: How two Humanitarian Entrepreneurs are using Tech to Build Bridges to Equality in Education and Transforming Lives_with Robby Cobbs and Kyle Sumrow</p>
+          <p class="pod-meta"><time datetime="2025-12-19">19 de diciembre de 2025</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Sarika Richard</p>
+          <p class="pod-desc">Robby comparte cómo su sabático en Puerto Rico y el encuentro con escuelas con pocos recursos, incluidas las que atendían a su propia familia, lo llevaron a impulsar Tech My School, y cómo la tecnología puede ser un puente frente a la desigualdad educativa.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/techmyschool-org-how-two-humanitarian-entrepreneurs/id1802452033?i=1000742014211" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: TechMySchool.Org: How two Humanitarian Entrepreneurs are using Tech to Build Bridges to Equality in Education and Transforming Lives_with Robby Cobbs and Kyle Sumrow">Apple</a><a class="listen-btn listen-youtube" href="https://www.youtube.com/watch?v=hDOlmS8tYgY" target="_blank" rel="noopener" aria-label="Ver en YouTube: TechMySchool.Org: How two Humanitarian Entrepreneurs are using Tech to Build Bridges to Equality in Education and Transforming Lives_with Robby Cobbs and Kyle Sumrow">YouTube</a><a class="listen-btn listen-episode" href="https://podcasters.spotify.com/pod/show/sarika24/episodes/TechMySchool-Org-How-two-Humanitarian-Entrepreneurs-are-using-Tech-to-Build-Bridges-to-Equality-in-Education-and-Transforming-Lives_with-Robby-Cobbs-and-Kyle-Sumrow-e3cj7v1" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: TechMySchool.Org: How two Humanitarian Entrepreneurs are using Tech to Build Bridges to Equality in Education and Transforming Lives_with Robby Cobbs and Kyle Sumrow">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-la-ruta-emprendedora-youtube-podcast" data-topic="both" data-show="la-ruta-emprendedora-youtube-podcast">
+        <img src="/assets/podcasts/la-ruta-emprendedora.webp" alt="Logo del pódcast La Ruta Emprendedora (YouTube podcast)" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School y Tech Plan Genie</span></div>
+          <h3>La Ruta Emprendedora (YouTube podcast)</h3>
+          <p class="pod-title">Meet Tech My School with Robert Cobbs</p>
+          <p class="pod-meta"><time datetime="2025-11-14">14 de noviembre de 2025</time></p>
+          <p class="pod-hosts"><span>Anfitriones:</span> Chiara Fontana y Ricardo Farinacci</p>
+          <p class="pod-desc">Robby comparte su trayectoria construyendo Tech My School, que trabaja para transformar los salones con tecnología asequible y accesible, y habla de crear Tech Plan Genie para ayudar a las escuelas a desarrollar planes tecnológicos sólidos. También conversa sobre la mentalidad, la disciplina y el propósito que guían su trabajo.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-youtube" href="https://www.youtube.com/watch?v=nhXUCB5vcIU" target="_blank" rel="noopener" aria-label="Ver en YouTube: Meet Tech My School with Robert Cobbs">YouTube</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-my-edtech-life" data-topic="both" data-show="my-edtech-life">
+        <img src="/assets/podcasts/my-edtech-life.webp" alt="Logo del pódcast My EdTech Life" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School y Tech Plan Genie</span></div>
+          <h3>My EdTech Life</h3>
+          <p class="pod-title">How AI Is Transforming School Technology Planning ft. Robbie Cobbs | My EdTech Life Ep.342</p>
+          <p class="pod-meta"><time datetime="2025-11-08">8 de noviembre de 2025</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Dr. Alfonso &quot;Fonz&quot; Mendoza Jr.</p>
+          <p class="pod-desc">Robby, fundador de Tech My School y creador de Tech Plan Genie, habla de cómo los líderes escolares pueden crear planes tecnológicos significativos y basados en datos, del encuentro con Google que impulsó Tech Plan Genie, y de la realidad de ser director de tecnología sin apoyo.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/how-ai-is-transforming-school-technology-planning-ft/id1508022885?i=1000735884803" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: How AI Is Transforming School Technology Planning ft. Robbie Cobbs | My EdTech Life Ep.342">Apple</a><a class="listen-btn listen-spotify" href="https://open.spotify.com/episode/33cQktNU6NoKPAGGL2Gt37" target="_blank" rel="noopener" aria-label="Escuchar en Spotify: How AI Is Transforming School Technology Planning ft. Robbie Cobbs | My EdTech Life Ep.342">Spotify</a><a class="listen-btn listen-youtube" href="https://www.youtube.com/watch?v=QpaBVHqe7Dk" target="_blank" rel="noopener" aria-label="Ver en YouTube: How AI Is Transforming School Technology Planning ft. Robbie Cobbs | My EdTech Life Ep.342">YouTube</a><a class="listen-btn listen-episode" href="https://www.myedtech.life/techplangenie/" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: How AI Is Transforming School Technology Planning ft. Robbie Cobbs | My EdTech Life Ep.342">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-la-trinchera-con-christian-sobrino" data-topic="tms" data-show="la-trinchera-con-christian-sobrino">
+        <img src="/assets/podcasts/la-trinchera.webp" alt="Logo del pódcast La Trinchera con Christian Sobrino" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School</span><span class="lang-chip">En español</span></div>
+          <h3>La Trinchera con Christian Sobrino</h3>
+          <p class="pod-title">#129: La visión y el compromiso educativo de Robbie Cobbs</p>
+          <p class="pod-meta"><time datetime="2025-03-05">5 de marzo de 2025</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Christian Sobrino</p>
+          <p class="pod-desc">Christian Sobrino entrevista a Robby, fundador de Tech My School y autor de Tech Centered, Learning Driven, sobre el trabajo de Tech My School para equipar escuelas públicas, charter y privadas en Puerto Rico con tecnología y formación profesional.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/129-la-visi%C3%B3n-y-el-compromiso-educativo-de-robbie-cobbs/id1600349730?i=1000697829084" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: #129: La visión y el compromiso educativo de Robbie Cobbs">Apple</a><a class="listen-btn listen-youtube" href="https://www.youtube.com/watch?v=THk11659Kps" target="_blank" rel="noopener" aria-label="Ver en YouTube: #129: La visión y el compromiso educativo de Robbie Cobbs">YouTube</a><a class="listen-btn listen-episode" href="https://www.buzzsprout.com/1889885/episodes/16720235" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: #129: La visión y el compromiso educativo de Robbie Cobbs">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="ep-25-my-edtech-life" data-topic="tms" data-show="my-edtech-life">
+        <img src="/assets/podcasts/my-edtech-life.webp" alt="Logo del pódcast My EdTech Life" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School</span></div>
+          <h3>My EdTech Life</h3>
+          <p class="pod-title">Episode 312: I Used My Boat Money to Start Tech My School with Robby Cobbs</p>
+          <p class="pod-meta"><time datetime="2025-02-17">17 de febrero de 2025</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Dr. Alfonso &quot;Fonz&quot; Mendoza Jr.</p>
+          <p class="pod-desc">Robby cuenta cómo usó sus ahorros, en lugar de comprar un bote, para lanzar Tech My School, su trayectoria de líder de EdTech a fundador de una organización sin fines de lucro, el estado de la educación en Puerto Rico, y cómo Tech My School cierra la brecha digital con tecnología y desarrollo profesional.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/episode-312-robby-cobbs/id1508022885?i=1000692914619" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: Episode 312: I Used My Boat Money to Start Tech My School with Robby Cobbs">Apple</a><a class="listen-btn listen-spotify" href="https://open.spotify.com/episode/563DVVv2GgIBozrZP3J7nM" target="_blank" rel="noopener" aria-label="Escuchar en Spotify: Episode 312: I Used My Boat Money to Start Tech My School with Robby Cobbs">Spotify</a><a class="listen-btn listen-youtube" href="https://www.youtube.com/watch?v=OEaZYihD2L4" target="_blank" rel="noopener" aria-label="Ver en YouTube: Episode 312: I Used My Boat Money to Start Tech My School with Robby Cobbs">YouTube</a><a class="listen-btn listen-episode" href="https://www.myedtech.life/robby/" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: Episode 312: I Used My Boat Money to Start Tech My School with Robby Cobbs">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-skip-the-lines-podcast-with-jonathan-mitchell" data-topic="tms" data-show="skip-the-lines-podcast-with-jonathan-mitchell">
+        <img src="/assets/podcasts/skip-the-lines.webp" alt="Logo del pódcast Skip the Lines Podcast, with Jonathan Mitchell" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School</span></div>
+          <h3>Skip the Lines Podcast, with Jonathan Mitchell</h3>
+          <p class="pod-title">How to Create Multiple Revenue Streams for Your Nonprofit with Robby Cobbs</p>
+          <p class="pod-meta"><time datetime="2024-08-20">20 de agosto de 2024</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Jonathan Mitchell</p>
+          <p class="pod-desc">Robby se reencuentra con su amigo de toda la vida Jonathan Mitchell, comparte su camino hasta convertirse en educador y filántropo, y habla de la misión de Tech My School de transformar la educación en Puerto Rico, con consejos sobre la enseñanza internacional y el lanzamiento de una organización sin fines de lucro.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/how-to-create-multiple-revenue-streams-for-your-nonprofit/id1844057243?i=1000730078774" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: How to Create Multiple Revenue Streams for Your Nonprofit with Robby Cobbs">Apple</a><a class="listen-btn listen-youtube" href="https://www.youtube.com/watch?v=S0mbtL_TiGs" target="_blank" rel="noopener" aria-label="Ver en YouTube: How to Create Multiple Revenue Streams for Your Nonprofit with Robby Cobbs">YouTube</a><a class="listen-btn listen-episode" href="https://www.buzzsprout.com/2347593/episodes/15580711" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: How to Create Multiple Revenue Streams for Your Nonprofit with Robby Cobbs">Episodio</a>
+          </div>
+        </div>
+      </article>
+      <article class="pod-card reveal" id="show-assess-that-with-tom-nat-tom-schimmer-podcast" data-topic="tms" data-show="assess-that-with-tom-nat-tom-schimmer-podcast">
+        <img src="/assets/podcasts/assess-that.webp" alt="Logo del pódcast Assess THAT with Tom &amp; Nat! (Tom Schimmer Podcast)" width="400" height="400" loading="lazy">
+        <div class="pod-body">
+          <div class="pod-badges"><span class="topic-chip">Tech My School</span></div>
+          <h3>Assess THAT with Tom &amp; Nat! (Tom Schimmer Podcast)</h3>
+          <p class="pod-title">Allowed an Opinion? | Robert Cobbs | What Are You Assessing?</p>
+          <p class="pod-meta"><time datetime="2022-05-09">9 de mayo de 2022</time></p>
+          <p class="pod-hosts"><span>Anfitrión:</span> Tom Schimmer</p>
+          <p class="pod-desc">En el segmento de entrevista (desde el minuto 13:25), Tom conversa con el educador Robby Cobbs sobre cómo llegó a Puerto Rico y por qué fundó la organización sin fines de lucro Tech My School. El episodio también incluye los segmentos Don&#x27;t @ Me y Assessment Corner de Tom.</p>
+          <div class="listen-row" aria-label="Escuchar">
+            <a class="listen-btn listen-apple" href="https://podcasts.apple.com/us/podcast/allowed-an-opinion-robert-cobbs-what-are-you-assessing/id1529365406?i=1000560025986" target="_blank" rel="noopener" aria-label="Escuchar en Apple Podcasts: Allowed an Opinion? | Robert Cobbs | What Are You Assessing?">Apple</a><a class="listen-btn listen-youtube" href="https://www.youtube.com/watch?v=Itfv2O4F53Y" target="_blank" rel="noopener" aria-label="Ver en YouTube: Allowed an Opinion? | Robert Cobbs | What Are You Assessing?">YouTube</a><a class="listen-btn listen-episode" href="https://assessthat.podbean.com/e/allowed-an-opinion-robert-cobbs-what-are-you-assessing/" target="_blank" rel="noopener" aria-label="Abrir la página del episodio: Allowed an Opinion? | Robert Cobbs | What Are You Assessing?">Episodio</a>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-filter" id="emptyFilter">Ninguna conversación coincide con ese filtro.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <div class="bg"></div>
+      <div class="scrim"></div>
+      <div class="body">
+        <div>
+          <h3>¿Quieres trabajar con nosotros?</h3>
+          <p>Ya seas una escuela lista para crecer o un donante listo para hacer un impacto generacional — hablemos.</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn btn-white" href="https://calendly.com/techmyschool/itpmeeting" target="_blank" rel="noopener">Agenda una reunión</a>
+          <a class="btn btn-green" href="donate.html">Donar</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+
+        <img src="/assets/logo.png" alt="Tech My School">
+        <p>Potenciando escuelas a través de la tecnología. Organización sin fines de lucro 501(c)(3) · EIN: 66-0996264. Los donativos son deducibles de impuestos.</p>
+      </div>
+      <div>
+        <h4>Nosotros</h4>
+        <ul><li><a href="../about.html#story">Nuestra historia</a></li><li><a href="../about.html#mission">Misión y valores</a></li><li><a href="../team.html">Nuestro equipo</a></li><li><a href="podcasts.html">Pódcasts</a></li><li><a href="../about.html#schools">Escuelas servidas</a></li><li><a href="../about.html#faqs">Preguntas frecuentes</a></li></ul>
+      </div>
+      <div>
+        <h4>Programas</h4>
+        <ul><li><a href="../services.html#itp">El ITP</a></li><li><a href="../services.html#pd">Desarrollo profesional</a></li><li><a href="stem-lab.html">Mobile STEM Lab</a></li><li><a href="../services.html#products">Productos</a></li><li><a href="../services.html#partners">Aliados</a></li><li><a href="conference.html">Conferencia</a></li></ul>
+      </div>
+      <div>
+        <h4>Más</h4>
+        <ul><li><a href="../resources.html">Recursos</a></li><li><a href="donate.html">Donar</a></li><li><a href="/es/ley-60">Ley 60</a></li><li><a href="contact.html">Contacto</a></li><li><a href="https://connect.techmyschool.org" target="_blank" rel="noopener">Acceso para maestros ↗</a></li><li><a href="https://www.techplangenie.com" target="_blank" rel="noopener">Tech Plan Genie ↗</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Tech My School · P.O. Box 1986, Luquillo, PR 00773</span>
+      <span><a href="../legal.html#privacy">Privacidad</a> · <a href="../legal.html#cookies">Cookies</a> · <a href="../legal.html#trademark">Marca registrada</a> · <a href="../legal.html#accessibility">Accesibilidad</a></span>
+      <span>(858) 899-7787 · info@techmyschool.org</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const header=document.getElementById('header');
+  addEventListener('scroll',()=>header.classList.toggle('scrolled',scrollY>10),{passive:true});
+  const burger=document.getElementById('hamburger'),links=document.getElementById('navLinks');
+  burger.addEventListener('click',()=>links.classList.toggle('open'));
+  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  const cards=[...document.querySelectorAll('.pod-card')];
+  const countEl=document.getElementById('resultCount');
+  const emptyEl=document.getElementById('emptyFilter');
+  function applyFilter(filter){
+    let shown=0;
+    cards.forEach(card=>{
+      const topic=card.dataset.topic;
+      const match=filter==='all'||topic===filter||(filter!=='both'&&topic==='both');
+      card.hidden=!match;
+      if(match) shown++;
+    });
+    countEl.textContent=countEl.dataset.template.replace('{n}', shown);
+    emptyEl.classList.toggle('show', shown===0);
+  }
+  function highlightShow(){
+    const hash=location.hash.replace('#','');
+    cards.forEach(card=>card.classList.remove('highlight'));
+    if(!hash) return;
+    const target=document.getElementById(hash);
+    const slug=hash.startsWith('show-')?hash.slice(5):(target&&target.dataset.show);
+    if(!slug) return;
+    cards.forEach(card=>{if(card.dataset.show===slug) card.classList.add('highlight')});
+  }
+  addEventListener('hashchange', highlightShow);
+  highlightShow();
+  document.querySelectorAll('.filter-bar button').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      document.querySelectorAll('.filter-bar button').forEach(b=>b.setAttribute('aria-pressed','false'));
+      btn.setAttribute('aria-pressed','true');
+      applyFilter(btn.dataset.filter);
+    });
+  });
+</script>
+<script>
+document.querySelectorAll('.has-menu > a').forEach(a=>{
+  a.addEventListener('click',e=>{
+    if(matchMedia('(hover: none)').matches && innerWidth>720){
+      const li=a.parentElement;
+      if(!li.classList.contains('open')){e.preventDefault();document.querySelectorAll('.has-menu.open').forEach(x=>x.classList.remove('open'));li.classList.add('open');}
+    }
+  });
+});
+document.addEventListener('click',e=>{if(!e.target.closest('.has-menu'))document.querySelectorAll('.has-menu.open').forEach(x=>x.classList.remove('open'))});
+</script>
+
+</body>
+</html>
