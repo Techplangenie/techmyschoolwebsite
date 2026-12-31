@@ -153,6 +153,24 @@
   .lang-switch:hover{border-color:currentColor}
   header.scrolled .lang-switch{border-color:rgba(40,40,40,.28)}
 
+  .book-guest{padding-top:0}
+  .book-card{background:var(--card);border-radius:var(--radius-lg);box-shadow:var(--shadow);padding:40px}
+  .book-card h2{font-size:clamp(26px,3.4vw,36px);color:var(--navy);margin-bottom:10px}
+  .book-card .lede{color:var(--ink-soft);margin-bottom:24px;max-width:62ch}
+  .book-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .book-card label{display:block;font-size:13.5px;font-weight:600;color:var(--navy);margin:0 0 6px 4px}
+  .book-card input,.book-card select,.book-card textarea{width:100%;padding:14px 18px;border-radius:14px;border:1.5px solid #dde6ec;font-size:15px;font-family:'Inter',sans-serif;margin-bottom:16px;background:var(--paper);color:var(--ink)}
+  .book-card input:focus,.book-card select:focus,.book-card textarea:focus{outline:none;border-color:var(--teal)}
+  .book-card textarea{min-height:120px;resize:vertical}
+  .book-card .full{grid-column:1/-1}
+  .hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+  .form-status{display:none;margin-top:8px;padding:14px 16px;border-radius:12px;font-size:14.5px}
+  .form-status.show{display:block}
+  .form-status.ok{background:var(--teal-soft);color:var(--navy)}
+  .form-status.err{background:#fdecec;color:#8a1f1f}
+  .book-card button:disabled{opacity:.65;cursor:wait;transform:none}
+  @media(max-width:720px){.book-grid{grid-template-columns:1fr}.book-card{padding:28px 20px}}
+
 </style>
 <style>
 
@@ -852,21 +870,35 @@
   </div>
 </section>
 
-<section style="padding-top:0">
+<section class="book-guest" id="book-robby">
   <div class="wrap">
-    <div class="cta-band reveal">
-      <div class="bg"></div>
-      <div class="scrim"></div>
-      <div class="body">
-        <div>
-          <h3>Want to work with us?</h3>
-          <p>Whether you're a school ready to grow, or a donor ready to make generational impact — let's talk.</p>
+    <div class="book-card reveal">
+      <div class="eyebrow">Podcast booking</div>
+      <h2>Book Robby on your next episode</h2>
+      <p class="lede">Invite Robby Cobbs, CEO &amp; Founder of Tech My School and builder of Tech Plan Genie, to talk about education technology, Tech My School, and Tech Plan Genie.</p>
+      <form id="guestForm" novalidate>
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="book-grid">
+          <div><label for="hostName">Host name *</label><input id="hostName" name="hostName" required autocomplete="name"></div>
+          <div><label for="hostEmail">Email *</label><input id="hostEmail" name="email" type="email" required autocomplete="email"></div>
+          <div><label for="podcastName">Podcast name *</label><input id="podcastName" name="podcastName" required></div>
+          <div><label for="podcastLink">Podcast link</label><input id="podcastLink" name="podcastLink" type="url" placeholder="https://"></div>
+          <div class="full"><label for="audience">Audience</label>
+            <select id="audience" name="audience">
+              <option value="">Select an audience</option>
+              <option>School leaders</option>
+              <option>Nonprofit &amp; donors</option>
+              <option>Puerto Rican diaspora</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="full"><label for="topicIdea">Topic idea</label><input id="topicIdea" name="topicIdea"></div>
+          <div class="full"><label for="timeframe">Preferred recording timeframe</label><input id="timeframe" name="timeframe" placeholder="For example, March 2027"></div>
+          <div class="full"><label for="guestMessage">Message</label><textarea id="guestMessage" name="message"></textarea></div>
         </div>
-        <div style="display:flex;gap:12px;flex-wrap:wrap">
-          <a class="btn btn-white" href="https://calendly.com/techmyschool/itpmeeting" target="_blank" rel="noopener">Book a meeting</a>
-          <a class="btn btn-green" href="donate.html">Donate</a>
-        </div>
-      </div>
+        <button class="btn btn-teal" type="submit" id="guestSubmit">Send booking request</button>
+        <p class="form-status" id="guestStatus" role="status" aria-live="polite"></p>
+      </form>
     </div>
   </div>
 </section>
@@ -934,6 +966,58 @@
   }
   addEventListener('hashchange', highlightShow);
   highlightShow();
+
+  const guestForm=document.getElementById('guestForm');
+  const guestStatus=document.getElementById('guestStatus');
+  function showGuestStatus(kind, text){
+    guestStatus.className='form-status show '+kind;
+    guestStatus.textContent=text;
+  }
+  const guestSubmit=document.getElementById('guestSubmit');
+  guestForm.addEventListener('submit',async e=>{
+    e.preventDefault();
+    const f=guestForm;
+    const name=f.hostName.value.trim(), email=f.email.value.trim(), show=f.podcastName.value.trim();
+    const link=f.podcastLink.value.trim();
+    if(!name||!email||!show){showGuestStatus('err','Please fill in host name, email, and podcast name.');return;}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){showGuestStatus('err','Please enter a valid email address.');return;}
+    if(link && !/^https?:\/\/.+/i.test(link)){showGuestStatus('err','Please enter a podcast link that starts with http:// or https://.');return;}
+    guestSubmit.disabled=true;
+    showGuestStatus('ok','Sending your request…');
+    try{
+      const res=await fetch('https://api.web3forms.com/submit',{
+        method:'POST',
+        headers:{'Content-Type':'application/json',Accept:'application/json'},
+        body:JSON.stringify({
+          access_key:'bf82dbc1-a131-4ce9-98c0-6345ef01bd42',
+          subject:'Podcast booking request: '+show,
+          from_name:'techmyschool.org podcast booking form',
+          replyto:email,
+          botcheck:f.botcheck.checked,
+          'Host name':name,
+          'Email':email,
+          'Podcast name':show,
+          'Podcast link':link||'(none)',
+          'Audience':f.audience.value||'(none)',
+          'Topic idea':f.topicIdea.value.trim()||'(none)',
+          'Preferred recording timeframe':f.timeframe.value.trim()||'(none)',
+          'Message':f.message.value.trim()||'(none)',
+          'Page':'EN'
+        })
+      });
+      const data=await res.json();
+      if(data.success){
+        guestForm.reset();
+        showGuestStatus('ok','Thanks. Your booking request was sent.');
+      }else{
+        showGuestStatus('err',data.message||'The request could not be sent. Please try again.');
+      }
+    }catch(err){
+      showGuestStatus('err','The request could not be sent. Please try again.');
+    }finally{
+      guestSubmit.disabled=false;
+    }
+  });
   document.querySelectorAll('.filter-bar button').forEach(btn=>{
     btn.addEventListener('click',()=>{
       document.querySelectorAll('.filter-bar button').forEach(b=>b.setAttribute('aria-pressed','false'));
