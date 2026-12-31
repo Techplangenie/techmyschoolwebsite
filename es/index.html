@@ -358,6 +358,22 @@
   .lang-switch{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(255,255,255,.45);border-radius:100px;padding:5px 12px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;letter-spacing:.04em;color:inherit;white-space:nowrap}
   .lang-switch:hover{border-color:currentColor}
   header.scrolled .lang-switch{border-color:rgba(40,40,40,.28)}
+
+  /* Compact podcast social-proof strip */
+  .heard-home{padding:28px 0 4px}
+  .heard-home .heard-row{display:flex;align-items:center;gap:16px 20px;flex-wrap:wrap}
+  .heard-home .heard-label{font-family:'Montserrat',sans-serif;font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);white-space:nowrap}
+  .heard-home .heard-logos{display:flex;flex-wrap:wrap;gap:8px;flex:1}
+  .heard-home .heard-logos a{display:grid;place-items:center;width:48px;height:48px;border-radius:12px;background:#fff;box-shadow:var(--shadow);overflow:hidden}
+  .heard-home .heard-logos img{width:48px;height:48px;object-fit:cover}
+  .heard-home .heard-more{font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;color:var(--teal);white-space:nowrap}
+  .heard-home a:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+  @media(max-width:720px){
+    .heard-home{padding:20px 0 0}
+    .heard-home .heard-row{flex-direction:column;align-items:flex-start}
+    .heard-home .heard-logos{width:100%}
+    .heard-home .heard-logos a,.heard-home .heard-logos img{width:42px;height:42px}
+  }
 </style>
 <style>
 /* ===== Mega menu ===== */
@@ -534,6 +550,7 @@ body.intro-lock{overflow:hidden}
           <a href="../about.html#mission"><strong>Misión y valores</strong><span>Por qué lo hacemos — los valores PARROT</span></a>
           <a href="../about.html#schools"><strong>Escuelas servidas</strong><span>Más de 50 en la isla y el mundo</span></a>
           <a href="../team.html"><strong>Nuestro equipo</strong><span>Junta, liderazgo y flock leaders</span></a>
+          <a href="podcasts.html"><strong>Pódcasts</strong><span>Conversaciones con Robby Cobbs</span></a>
           <a href="../about.html#faqs"><strong>Preguntas frecuentes</strong><span>Preguntas comunes, contestadas</span></a>
         </div>
       </li>
@@ -603,6 +620,18 @@ body.intro-lock{overflow:hidden}
     </div>
   </div>
 </div>
+
+
+<!-- AS HEARD ON -->
+<section class="heard-home" aria-labelledby="heardHomeLabel">
+  <div class="wrap heard-row">
+    <p class="heard-label" id="heardHomeLabel">Escúchalo en</p>
+    <div class="heard-logos">
+      <a href="podcasts.html#show-edtech-avenue-an-educational-technology-podcast" aria-label="Edtech Avenue: An Educational Technology Podcast"><img src="/assets/podcasts/edtech-avenue.webp" alt="Logo del pódcast Edtech Avenue: An Educational Technology Podcast" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-small-gutsy-nonprofit-stories-with-heart" aria-label="Small &amp; Gutsy: Nonprofit Stories with Heart"><img src="/assets/podcasts/small-and-gutsy.webp" alt="Logo del pódcast Small &amp; Gutsy: Nonprofit Stories with Heart" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-chats-with-drew" aria-label="Chats with Drew"><img src="/assets/podcasts/chats-with-drew.webp" alt="Logo del pódcast Chats with Drew" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-international-teacher-podcast" aria-label="International Teacher Podcast"><img src="/assets/podcasts/international-teacher-podcast.webp" alt="Logo del pódcast International Teacher Podcast" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-positive-philter-podcast" aria-label="Positive Philter Podcast"><img src="/assets/podcasts/positive-philter.webp" alt="Logo del pódcast Positive Philter Podcast" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-thriveinedu-by-dr-rachelle-dene-poth" aria-label="THRIVEinEDU by Dr. Rachelle Dené Poth"><img src="/assets/podcasts/thriveinedu.webp" alt="Logo del pódcast THRIVEinEDU by Dr. Rachelle Dené Poth" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-the-innovator-s-mindset-podcast" aria-label="The Innovator&#x27;s Mindset Podcast"><img src="/assets/podcasts/innovators-mindset.webp" alt="Logo del pódcast The Innovator&#x27;s Mindset Podcast" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-homeschool-yo-kids" aria-label="Homeschool Yo Kids"><img src="/assets/podcasts/homeschool-yo-kids.webp" alt="Logo del pódcast Homeschool Yo Kids" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-tech-can-t-save-us-literal-humans" aria-label="Tech Can&#x27;t Save Us (Literal Humans)"><img src="/assets/podcasts/tech-cant-save-us.webp" alt="Logo del pódcast Tech Can&#x27;t Save Us (Literal Humans)" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-the-business-game" aria-label="The Business Game"><img src="/assets/podcasts/business-game.webp" alt="Logo del pódcast The Business Game" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-rainbow-skies-for-teachers-rainbow-sky-creations" aria-label="Rainbow Skies for Teachers (Rainbow Sky Creations)"><img src="/assets/podcasts/rainbow-skies.webp" alt="Logo del pódcast Rainbow Skies for Teachers (Rainbow Sky Creations)" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-the-weird-canadian" aria-label="The Weird Canadian"><img src="/assets/podcasts/weird-canadian.webp" alt="Logo del pódcast The Weird Canadian" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-real-entrepreneurs" aria-label="Real Entrepreneurs"><img src="/assets/podcasts/real-entrepreneurs.webp" alt="Logo del pódcast Real Entrepreneurs" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-snowpal-software-development-finance-and-ai" aria-label="Snowpal: Software Development, Finance and AI"><img src="/assets/podcasts/snowpal.webp" alt="Logo del pódcast Snowpal: Software Development, Finance and AI" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-unmasking-with-male-educators-taking-off-the-mask" aria-label="unMASKing with Male Educators (Taking Off The Mask)"><img src="/assets/podcasts/unmasking-male-educators.webp" alt="Logo del pódcast unMASKing with Male Educators (Taking Off The Mask)" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-king-dems-podcast" aria-label="King Dems Podcast"><img src="/assets/podcasts/king-dems-podcast.webp" alt="Logo del pódcast King Dems Podcast" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-diary-of-a-cfo" aria-label="Diary of a CFO"><img src="/assets/podcasts/diary-of-a-cfo.webp" alt="Logo del pódcast Diary of a CFO" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-the-bid-picture-with-bidemi-ologunde" aria-label="The Bid Picture with Bidemi Ologunde"><img src="/assets/podcasts/bid-picture.webp" alt="Logo del pódcast The Bid Picture with Bidemi Ologunde" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-make-it-happen" aria-label="Make It Happen"><img src="/assets/podcasts/make-it-happen.webp" alt="Logo del pódcast Make It Happen" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-mission-undercover" aria-label="Mission Undercover"><img src="/assets/podcasts/mission-undercover.webp" alt="Logo del pódcast Mission Undercover" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-dopamine-dialogues-sarika-richard" aria-label="Dopamine Dialogues: Sarika Richard"><img src="/assets/podcasts/dopamine-dialogues.webp" alt="Logo del pódcast Dopamine Dialogues: Sarika Richard" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-la-ruta-emprendedora-youtube-podcast" aria-label="La Ruta Emprendedora (YouTube podcast)"><img src="/assets/podcasts/la-ruta-emprendedora.webp" alt="Logo del pódcast La Ruta Emprendedora (YouTube podcast)" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-my-edtech-life" aria-label="My EdTech Life"><img src="/assets/podcasts/my-edtech-life.webp" alt="Logo del pódcast My EdTech Life" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-la-trinchera-con-christian-sobrino" aria-label="La Trinchera con Christian Sobrino"><img src="/assets/podcasts/la-trinchera.webp" alt="Logo del pódcast La Trinchera con Christian Sobrino" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-skip-the-lines-podcast-with-jonathan-mitchell" aria-label="Skip the Lines Podcast, with Jonathan Mitchell"><img src="/assets/podcasts/skip-the-lines.webp" alt="Logo del pódcast Skip the Lines Podcast, with Jonathan Mitchell" width="48" height="48" loading="lazy"></a><a href="podcasts.html#show-assess-that-with-tom-nat-tom-schimmer-podcast" aria-label="Assess THAT with Tom &amp; Nat! (Tom Schimmer Podcast)"><img src="/assets/podcasts/assess-that.webp" alt="Logo del pódcast Assess THAT with Tom &amp; Nat! (Tom Schimmer Podcast)" width="48" height="48" loading="lazy"></a>
+    </div>
+    <a class="heard-more" href="podcasts.html">Todas las conversaciones →</a>
+  </div>
+</section>
 
 <!-- AUDIENCE CARDS -->
 <section class="audience">
@@ -999,7 +1028,7 @@ if(BEHOLD_FEED_URL){
       </div>
       <div>
         <h4>Nosotros</h4>
-        <ul><li><a href="../about.html#story">Nuestra historia</a></li><li><a href="../about.html#mission">Misión y valores</a></li><li><a href="../team.html">Nuestro equipo</a></li><li><a href="../about.html#schools">Escuelas servidas</a></li><li><a href="../about.html#faqs">Preguntas frecuentes</a></li></ul>
+        <ul><li><a href="../about.html#story">Nuestra historia</a></li><li><a href="../about.html#mission">Misión y valores</a></li><li><a href="../team.html">Nuestro equipo</a></li><li><a href="podcasts.html">Pódcasts</a></li><li><a href="../about.html#schools">Escuelas servidas</a></li><li><a href="../about.html#faqs">Preguntas frecuentes</a></li></ul>
       </div>
       <div>
         <h4>Programas</h4>
