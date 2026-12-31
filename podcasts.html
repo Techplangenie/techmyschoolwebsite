@@ -168,6 +168,7 @@
   .form-status.show{display:block}
   .form-status.ok{background:var(--teal-soft);color:var(--navy)}
   .form-status.err{background:#fdecec;color:#8a1f1f}
+  .book-card button:disabled{opacity:.65;cursor:wait;transform:none}
   @media(max-width:720px){.book-grid{grid-template-columns:1fr}.book-card{padding:28px 20px}}
 
 </style>
@@ -874,12 +875,9 @@
     <div class="book-card reveal">
       <div class="eyebrow">Podcast booking</div>
       <h2>Book Robby on your next episode</h2>
-      <p class="lede">Invite Robby Cobbs, CEO &amp; Founder of Tech My School and builder of Tech Plan Genie, to talk about education technology, Tech My School, and Tech Plan Genie. Submissions open an email to info@techmyschool.org.</p>
+      <p class="lede">Invite Robby Cobbs, CEO &amp; Founder of Tech My School and builder of Tech Plan Genie, to talk about education technology, Tech My School, and Tech Plan Genie.</p>
       <form id="guestForm" novalidate>
-        <div class="hp" aria-hidden="true">
-          <label for="company_website">Company website</label>
-          <input id="company_website" name="company_website" type="text" tabindex="-1" autocomplete="off">
-        </div>
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="book-grid">
           <div><label for="hostName">Host name *</label><input id="hostName" name="hostName" required autocomplete="name"></div>
           <div><label for="hostEmail">Email *</label><input id="hostEmail" name="email" type="email" required autocomplete="email"></div>
@@ -898,7 +896,7 @@
           <div class="full"><label for="timeframe">Preferred recording timeframe</label><input id="timeframe" name="timeframe" placeholder="For example, March 2027"></div>
           <div class="full"><label for="guestMessage">Message</label><textarea id="guestMessage" name="message"></textarea></div>
         </div>
-        <button class="btn btn-teal" type="submit">Send booking request</button>
+        <button class="btn btn-teal" type="submit" id="guestSubmit">Send booking request</button>
         <p class="form-status" id="guestStatus" role="status" aria-live="polite"></p>
       </form>
     </div>
@@ -975,28 +973,50 @@
     guestStatus.className='form-status show '+kind;
     guestStatus.textContent=text;
   }
-  guestForm.addEventListener('submit',e=>{
+  const guestSubmit=document.getElementById('guestSubmit');
+  guestForm.addEventListener('submit',async e=>{
     e.preventDefault();
     const f=guestForm;
-    if(f.company_website.value.trim()){showGuestStatus('ok','Thanks. Your request was received.');return;}
     const name=f.hostName.value.trim(), email=f.email.value.trim(), show=f.podcastName.value.trim();
     const link=f.podcastLink.value.trim();
     if(!name||!email||!show){showGuestStatus('err','Please fill in host name, email, and podcast name.');return;}
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){showGuestStatus('err','Please enter a valid email address.');return;}
     if(link && !/^https?:\/\/.+/i.test(link)){showGuestStatus('err','Please enter a podcast link that starts with http:// or https://.');return;}
-    const body=[
-      'Podcast booking request','',
-      'Host name: '+name,
-      'Email: '+email,
-      'Podcast name: '+show,
-      'Podcast link: '+(link||'(none)'),
-      'Audience: '+(f.audience.value||'(none)'),
-      'Topic idea: '+(f.topicIdea.value.trim()||'(none)'),
-      'Preferred recording timeframe: '+(f.timeframe.value.trim()||'(none)'),
-      'Message: '+(f.message.value.trim()||'(none)')
-    ].join('\n');
-    location.href='mailto:info@techmyschool.org?subject='+encodeURIComponent('Podcast booking request from '+name+' / '+show)+'&body='+encodeURIComponent(body);
-    showGuestStatus('ok','Your email app should open with the booking request addressed to info@techmyschool.org. Please send that email to complete the request.');
+    guestSubmit.disabled=true;
+    showGuestStatus('ok','Sending your request…');
+    try{
+      const res=await fetch('https://api.web3forms.com/submit',{
+        method:'POST',
+        headers:{'Content-Type':'application/json',Accept:'application/json'},
+        body:JSON.stringify({
+          access_key:'bf82dbc1-a131-4ce9-98c0-6345ef01bd42',
+          subject:'Podcast booking request: '+show,
+          from_name:'techmyschool.org podcast booking form',
+          replyto:email,
+          botcheck:f.botcheck.checked,
+          'Host name':name,
+          'Email':email,
+          'Podcast name':show,
+          'Podcast link':link||'(none)',
+          'Audience':f.audience.value||'(none)',
+          'Topic idea':f.topicIdea.value.trim()||'(none)',
+          'Preferred recording timeframe':f.timeframe.value.trim()||'(none)',
+          'Message':f.message.value.trim()||'(none)',
+          'Page':'EN'
+        })
+      });
+      const data=await res.json();
+      if(data.success){
+        guestForm.reset();
+        showGuestStatus('ok','Thanks. Your booking request was sent.');
+      }else{
+        showGuestStatus('err',data.message||'The request could not be sent. Please try again.');
+      }
+    }catch(err){
+      showGuestStatus('err','The request could not be sent. Please try again.');
+    }finally{
+      guestSubmit.disabled=false;
+    }
   });
   document.querySelectorAll('.filter-bar button').forEach(btn=>{
     btn.addEventListener('click',()=>{

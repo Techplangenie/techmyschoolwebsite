@@ -168,6 +168,7 @@
   .form-status.show{display:block}
   .form-status.ok{background:var(--teal-soft);color:var(--navy)}
   .form-status.err{background:#fdecec;color:#8a1f1f}
+  .book-card button:disabled{opacity:.65;cursor:wait;transform:none}
   @media(max-width:720px){.book-grid{grid-template-columns:1fr}.book-card{padding:28px 20px}}
 
 </style>
@@ -874,12 +875,9 @@
     <div class="book-card reveal">
       <div class="eyebrow">Reserva para pódcast</div>
       <h2>Invita a Robby a tu próximo episodio</h2>
-      <p class="lede">Invita a Robby Cobbs, CEO y fundador de Tech My School y creador de Tech Plan Genie, a hablar de tecnología educativa, Tech My School y Tech Plan Genie. El envío abre un correo a info@techmyschool.org.</p>
+      <p class="lede">Invita a Robby Cobbs, CEO y fundador de Tech My School y creador de Tech Plan Genie, a hablar de tecnología educativa, Tech My School y Tech Plan Genie.</p>
       <form id="guestForm" novalidate>
-        <div class="hp" aria-hidden="true">
-          <label for="company_website">Sitio web de la empresa</label>
-          <input id="company_website" name="company_website" type="text" tabindex="-1" autocomplete="off">
-        </div>
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="book-grid">
           <div><label for="hostName">Nombre del anfitrión *</label><input id="hostName" name="hostName" required autocomplete="name"></div>
           <div><label for="hostEmail">Correo electrónico *</label><input id="hostEmail" name="email" type="email" required autocomplete="email"></div>
@@ -898,7 +896,7 @@
           <div class="full"><label for="timeframe">Periodo preferido para grabar</label><input id="timeframe" name="timeframe" placeholder="Por ejemplo, marzo de 2027"></div>
           <div class="full"><label for="guestMessage">Mensaje</label><textarea id="guestMessage" name="message"></textarea></div>
         </div>
-        <button class="btn btn-teal" type="submit">Enviar solicitud</button>
+        <button class="btn btn-teal" type="submit" id="guestSubmit">Enviar solicitud</button>
         <p class="form-status" id="guestStatus" role="status" aria-live="polite"></p>
       </form>
     </div>
@@ -975,28 +973,50 @@
     guestStatus.className='form-status show '+kind;
     guestStatus.textContent=text;
   }
-  guestForm.addEventListener('submit',e=>{
+  const guestSubmit=document.getElementById('guestSubmit');
+  guestForm.addEventListener('submit',async e=>{
     e.preventDefault();
     const f=guestForm;
-    if(f.company_website.value.trim()){showGuestStatus('ok','Gracias. Recibimos tu solicitud.');return;}
     const name=f.hostName.value.trim(), email=f.email.value.trim(), show=f.podcastName.value.trim();
     const link=f.podcastLink.value.trim();
     if(!name||!email||!show){showGuestStatus('err','Completa el nombre del anfitrión, el correo y el nombre del pódcast.');return;}
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){showGuestStatus('err','Escribe un correo electrónico válido.');return;}
     if(link && !/^https?:\/\/.+/i.test(link)){showGuestStatus('err','El enlace del pódcast debe empezar con http:// o https://.');return;}
-    const body=[
-      'Solicitud para reservar a Robby en un pódcast','',
-      'Nombre del anfitrión: '+name,
-      'Correo: '+email,
-      'Nombre del pódcast: '+show,
-      'Enlace del pódcast: '+(link||'(ninguno)'),
-      'Audiencia: '+(f.audience.value||'(ninguna)'),
-      'Idea de tema: '+(f.topicIdea.value.trim()||'(ninguna)'),
-      'Periodo preferido para grabar: '+(f.timeframe.value.trim()||'(ninguno)'),
-      'Mensaje: '+(f.message.value.trim()||'(ninguno)')
-    ].join('\n');
-    location.href='mailto:info@techmyschool.org?subject='+encodeURIComponent('Solicitud de pódcast de '+name+' / '+show)+'&body='+encodeURIComponent(body);
-    showGuestStatus('ok','Tu aplicación de correo debería abrirse con la solicitud dirigida a info@techmyschool.org. Envía ese correo para completar la solicitud.');
+    guestSubmit.disabled=true;
+    showGuestStatus('ok','Enviando tu solicitud…');
+    try{
+      const res=await fetch('https://api.web3forms.com/submit',{
+        method:'POST',
+        headers:{'Content-Type':'application/json',Accept:'application/json'},
+        body:JSON.stringify({
+          access_key:'bf82dbc1-a131-4ce9-98c0-6345ef01bd42',
+          subject:'Podcast booking request: '+show,
+          from_name:'techmyschool.org podcast booking form',
+          replyto:email,
+          botcheck:f.botcheck.checked,
+          'Host name':name,
+          'Email':email,
+          'Podcast name':show,
+          'Podcast link':link||'(none)',
+          'Audience':f.audience.value||'(none)',
+          'Topic idea':f.topicIdea.value.trim()||'(none)',
+          'Preferred recording timeframe':f.timeframe.value.trim()||'(none)',
+          'Message':f.message.value.trim()||'(none)',
+          'Page':'ES'
+        })
+      });
+      const data=await res.json();
+      if(data.success){
+        guestForm.reset();
+        showGuestStatus('ok','Gracias. Tu solicitud fue enviada.');
+      }else{
+        showGuestStatus('err',data.message||'No se pudo enviar la solicitud. Inténtalo de nuevo.');
+      }
+    }catch(err){
+      showGuestStatus('err','No se pudo enviar la solicitud. Inténtalo de nuevo.');
+    }finally{
+      guestSubmit.disabled=false;
+    }
   });
   document.querySelectorAll('.filter-bar button').forEach(btn=>{
     btn.addEventListener('click',()=>{
